@@ -125,7 +125,7 @@ const collections = [
     {"title": "Dragon ball M.Review", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Dbz-review_dikplq.mp4", "duration": "5:09"},
     {"title": "Lionel Ozil", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Lionel_Ozil_ntnmqd.mp4", "duration": "0:40"}
   ] },
-  { id: "messenger-suff", tone: "#60c6ff", wash: "#164b83", label: "MESSENGER SUFF", videos: [
+  { id: "messenger-stuff", tone: "#60c6ff", wash: "#164b83", label: "MESSENGER STUFF", videos: [
     {"title": "3ASSIR DUB 1", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/3ASSIR%20DUB%201.mp4"},
     {"title": "3ASSIR DUB 2", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/3ASSIR%20DUB%202.mp4"},
     {"title": "3ASSIR DUB 3", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/3ASSIR%20DUB%203.mp4"},
@@ -267,7 +267,7 @@ const tiles = collections.map((collection, index) => {
   const link = document.createElement("a");
   link.href = "#" + collection.id;
   link.className = "tile";
-  if (collection.id === "messenger-suff") {
+  if (collection.id === "messenger-stuff") {
     item.className = "messenger-entry";
     link.classList.add("messenger-launch");
     link.setAttribute("aria-label", collection.label);
@@ -288,7 +288,7 @@ const tiles = collections.map((collection, index) => {
   path.setAttribute("stroke-width", "1.5");
   path.setAttribute("stroke-linejoin", "round");
   path.setAttribute("stroke-linecap", "round");
-  if (collection.id === "messenger-suff") {
+  if (collection.id === "messenger-stuff") {
     path.setAttribute("fill", "currentColor");
     path.setAttribute("fill-rule", "evenodd");
     path.setAttribute("stroke", "none");
@@ -1656,9 +1656,14 @@ function closeGame() {
 gameDialog.addEventListener("close", finishGame);
 byId("game-close").addEventListener("click", closeGame);
 
+function pauseVideoForAction() {
+  // Cancel a delayed desktop single-tap so it cannot restart the video after leaving.
+  clearTimeout(desktopClickTimer);
+  player.pause();
+}
 byId("game-open").addEventListener("click", () => {
   if (gameDialog.hasAttribute("open")) return;
-  player.pause();
+  pauseVideoForAction();
   if (player.webkitDisplayingFullscreen) player.webkitExitFullscreen?.();
   try {
     gameDialog.showModal();
@@ -1725,6 +1730,7 @@ let archiveMusicEnabled = false;
 let archiveMusicUnlocked = false;
 let archiveMusicNeedsGesture = false;
 let mobilePageActive = true;
+let externalMediaAway = false;
 let mobileFocusObserved = document.hasFocus();
 
 function selectNextSong() {
@@ -1762,7 +1768,7 @@ function videoIsPlaying() {
 }
 
 function syncArchiveMusic() {
-  const interrupted = gameDialog.hasAttribute("open") || videoIsPlaying();
+  const interrupted = externalMediaAway || gameDialog.hasAttribute("open") || videoIsPlaying();
   if (interrupted && archiveMusicUnlocked && archiveMusicEnabled) resumeWithFade = true;
   if (!archiveMusicUnlocked || !archiveMusicEnabled || interrupted || (mobileView.matches && (!mobilePageActive || document.hidden))) {
     cancelAnimationFrame(fadeFrame);
@@ -1782,6 +1788,10 @@ function syncArchiveMusic() {
 }
 
 archiveAudio.addEventListener("playing", () => {
+  if (externalMediaAway) {
+    archiveAudio.pause();
+    return;
+  }
   if (mobileView.matches && (!mobilePageActive || document.hidden || (mobileFocusObserved && !document.hasFocus()))) {
     archiveAudio.muted = true;
     archiveAudio.pause();
@@ -1912,6 +1922,30 @@ if (mobileView.matches) {
     }
   }, 800);
 }
+function leaveForExternalMedia() {
+  externalMediaAway = true;
+  pauseVideoForAction();
+  syncArchiveMusic();
+}
+for (const id of ["spotify-link", "youtube-link"]) {
+  const link = byId(id);
+  link.addEventListener("click", leaveForExternalMedia);
+  link.addEventListener("auxclick", event => {
+    if (event.button === 1) leaveForExternalMedia();
+  });
+}
+function resumeArchiveAfterExternalMedia() {
+  if (!externalMediaAway || document.hidden || !document.hasFocus()) return;
+  externalMediaAway = false;
+  // Restore music preferences on return, but never restart a video automatically.
+  syncArchiveMusic();
+}
+window.addEventListener("focus", resumeArchiveAfterExternalMedia);
+window.addEventListener("pageshow", resumeArchiveAfterExternalMedia);
+document.addEventListener("visibilitychange", resumeArchiveAfterExternalMedia);
+document.addEventListener("pointerdown", resumeArchiveAfterExternalMedia);
+document.addEventListener("touchstart", resumeArchiveAfterExternalMedia, {passive:true});
+document.addEventListener("keydown", resumeArchiveAfterExternalMedia);
 for (const event of ["play", "pause", "ended", "emptied"]) {
   player.addEventListener(event, syncArchiveMusic);
 }
@@ -1927,7 +1961,8 @@ function clearPlayer() {
   if (playerScreen.classList.contains("is-expanded")) exitPlayerFullscreen().catch(() => {});
   byId("game-open").hidden = true;
   byId("spotify-link").hidden = true;
-  playerScreen.closest(".screen-shell").classList.remove("spotify-active", "game-active");
+  byId("youtube-link").hidden = true;
+  playerScreen.closest(".screen-shell").classList.remove("spotify-active", "game-active", "youtube-active");
   closeGame();
   player.hidden = true;
   playerTools.hidden = true;
@@ -1989,6 +2024,10 @@ function renderPlaylist(videos, collectionId) {
       spotifyLink.hidden = video.title !== "كفاح روح";
       playerScreen.closest(".screen-shell").classList.toggle("spotify-active", !spotifyLink.hidden);
       spotifyLink.target = mobileView.matches ? "_self" : "_blank";
+      const youtubeLink = byId("youtube-link");
+      youtubeLink.hidden = video.title !== "أفضل 5 أفلام موسيقية";
+      playerScreen.closest(".screen-shell").classList.toggle("youtube-active", !youtubeLink.hidden);
+      youtubeLink.target = mobileView.matches ? "_self" : "_blank";
       player.setAttribute("aria-label", label.textContent);
       selectedDuration = video.duration
         ? video.duration.split(":").reduce((seconds, unit) => seconds * 60 + Number(unit), 0)
@@ -2059,15 +2098,16 @@ function renderPlaylist(videos, collectionId) {
 function renderRoute(moveFocus) {
   if(document.body.classList.contains("intro")) return;
   emptyPanorama();
-  const [route, requested] = location.hash.slice(1).split("/");
+  const [rawRoute, requested] = location.hash.slice(1).split("/");
+  const route = rawRoute === "messenger-suff" ? "messenger-stuff" : rawRoute;
   const index = collections.findIndex((collection) => collection.id === route);
   const collection = route === "deep-web" ? secretCollection : collections[index];
   if (!collection) fallbackWorkEntry = false;
   clearPlayer();
   document.body.classList.toggle("has-work", Boolean(collection));
   document.body.classList.toggle("deep-web", collection === secretCollection);
-  document.body.classList.toggle("messenger-page", collection?.id === "messenger-suff");
-  byId("messenger-credit").hidden = collection?.id !== "messenger-suff";
+  document.body.classList.toggle("messenger-page", collection?.id === "messenger-stuff");
+  byId("messenger-credit").hidden = collection?.id !== "messenger-stuff";
   document.body.style.setProperty("--studio-tone", collection?.tone || "#ff9d60");
   document.body.style.setProperty("--studio-wash", collection?.wash || "#78442d");
   home.hidden = Boolean(collection);
@@ -2096,7 +2136,7 @@ function renderRoute(moveFocus) {
         if(parent.tagName==="DETAILS")parent.open=true;
       }
       button?.click();
-    } else if (collection !== secretCollection && collection.id !== "messenger-suff") drawPanorama(collection);
+    } else if (collection !== secretCollection && collection.id !== "messenger-stuff") drawPanorama(collection);
     if (typeof collectionView.getAnimations === "function") collectionView.getAnimations().forEach((animation) => animation.cancel());
     if (!mobileView.matches && collection !== secretCollection && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
       animateIfSupported(collectionView, [{ opacity: 0, transform: "translateY(10px)" }, { opacity: 1, transform: "translateY(0)" }], { duration: 360, easing: "ease-out" });
@@ -2210,7 +2250,7 @@ document.addEventListener("click", (event) => {
   const destination = link.getAttribute("href");
   if (!destination || destination === location.hash) return;
   const collectionId = destination.slice(1).split("/")[0];
-  const isWork = collectionId === "deep-web" || collections.some(collection => collection.id === collectionId);
+  const isWork = collectionId === "deep-web" || collectionId === "messenger-suff" || collections.some(collection => collection.id === collectionId);
   if (!isWork && destination !== "#collections" && destination !== "#home") return;
   event.preventDefault();
   const workEntry = fallbackWorkEntry || Boolean(history.state && history.state.mofWork);
