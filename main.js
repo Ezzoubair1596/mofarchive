@@ -5,125 +5,125 @@
 // The duration is optional.
 const collections = [
   { id: "tv", tone: "#ffa36c", wash: "#87472d", label: "MOF TV", videos: [
-    {"title": "MOF Tv 2024 (Latest)", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795557839/MOF_TV_2024_dr4dtm.mp4", "duration": "14:22"},
-    {"title": "MOF Tv 01", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720347/MOF_Tv_1_-_MARS_2020.mp4", "duration": "9:19"},
-    {"title": "MOF Tv 02", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720350/MOF_Tv_2_-_APRIL_2020.mp4", "duration": "7:00"},
-    {"title": "MOF Tv 03", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795559112/MOF-Tv-3-MAI-2020-compressed_le8e5t.mp4", "duration": "16:15"},
-    {"title": "MOF Tv 04", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720598/MOF_Tv_THE_BIG_SHOW_-_compressed.mp4", "duration": "22:38"},
-    {"title": "MOF Tv 05", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795559119/MOF-TV-5-DEC-2021-compressed_vdupi0.mp4", "duration": "20:02"},
-    {"title": "OLD Tv 2017", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795557790/OLD_MOF_Tv_-_2018_ab4yvy.mp4", "duration": "9:13"},
-    {"title": "OLD Tv 2018", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795557782/OLD_MOF_Tv_-_2019_m9nywa.mp4", "duration": "10:33"}
+    {"title": "MOF Tv 2024 (Latest)", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_TV_2024_dr4dtm.mp4", "duration": "14:22"},
+    {"title": "MOF Tv 01", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_Tv_1_-_MARS_2020.mp4", "duration": "9:19"},
+    {"title": "MOF Tv 02", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_Tv_2_-_APRIL_2020.mp4", "duration": "7:00"},
+    {"title": "MOF Tv 03", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF-Tv-3-MAI-2020-compressed_le8e5t.mp4", "duration": "16:15"},
+    {"title": "MOF Tv 04", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_Tv_THE_BIG_SHOW_-_compressed.mp4", "duration": "22:38"},
+    {"title": "MOF Tv 05", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF-TV-5-DEC-2021-compressed_vdupi0.mp4", "duration": "20:02"},
+    {"title": "OLD Tv 2017", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/OLD_MOF_Tv_-_2018_ab4yvy.mp4", "duration": "9:13"},
+    {"title": "OLD Tv 2018", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/OLD_MOF_Tv_-_2019_m9nywa.mp4", "duration": "10:33"}
   ] },
   { id: "reports", tone: "#d2acff", wash: "#513477", label: "MOF REPORTS", videos: [
-    {"title": "MOF REPORTS - Ep 01", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795718473/MOF_REPORTS_-_EP01.mp4", "duration": "5:10"},
-    {"title": "MOF REPORTS - Ep 02", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795718464/MOF_REPORTS_-_EP02.mp4", "duration": "5:23"},
-    {"title": "MOF REPORTS - Ep 03", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795718477/MOF_REPORTS_-_EP03.mp4", "duration": "7:30"},
-    {"title": "MOF REPORTS - Ep 04", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795718478/MOF_REPORTS_-_EP04.mp4", "duration": "6:17"},
-    {"title": "MOF REPORTS - Ep 05", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795718478/MOF_REPORTS_-_EP05.mp4", "duration": "6:40"},
-    {"title": "MOF REPORTS - Ep 06 END", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795718476/MOF_REPORTS_-_EP06_END.mp4", "duration": "6:08"}
+    {"title": "MOF REPORTS - Ep 01", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_REPORTS_-_EP01.mp4", "duration": "5:10"},
+    {"title": "MOF REPORTS - Ep 02", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_REPORTS_-_EP02.mp4", "duration": "5:23"},
+    {"title": "MOF REPORTS - Ep 03", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_REPORTS_-_EP03.mp4", "duration": "7:30"},
+    {"title": "MOF REPORTS - Ep 04", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_REPORTS_-_EP04.mp4", "duration": "6:17"},
+    {"title": "MOF REPORTS - Ep 05", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_REPORTS_-_EP05.mp4", "duration": "6:40"},
+    {"title": "MOF REPORTS - Ep 06 END", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_REPORTS_-_EP06_END.mp4", "duration": "6:08"}
   ] },
   { id: "tapes", tone: "#81d9f2", wash: "#285a68", label: "MOF TAPES", videos: [
-    {"title": "MOF TAPES - 01", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795719064/MOF_TAPES_01.mp4", "duration": "10:58"},
-    {"title": "MOF TAPES - 02", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795719059/MOF_TAPES_02.mp4", "duration": "12:57"},
-    {"title": "MOF TAPES - 03", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795719071/MOF_TAPES_03.mp4", "duration": "9:27"}
+    {"title": "MOF TAPES - 01", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_TAPES_01.mp4", "duration": "10:58"},
+    {"title": "MOF TAPES - 02", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_TAPES_02.mp4", "duration": "12:57"},
+    {"title": "MOF TAPES - 03", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_TAPES_03.mp4", "duration": "9:27"}
   ] },
   { id: "dub", tone: "#ffa0cb", wash: "#793650", label: "MOF DUB", videos: [
-    {"title": "DUB 2019 - SNK", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795552086/DUB_2019_-_SNK_pzskep.mp4", "duration": "6:50"},
-    {"title": "DUB 2020 - CLASS", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795552088/DUB_2020_-_CLASS_ph01pg.mp4", "duration": "16:02"},
-    {"title": "DUB 2021 - TEAM 1", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720751/DUB_2021_-_TEAM_1.mp4", "duration": "10:45"},
-    {"title": "DUB 2021 - TEAM 2", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795717631/MOF_DUB_DREAM_TEAM_FINAL.mp4", "duration": "9:18"},
-    {"title": "DUB 2021 - TEAM 3", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720734/DUB_2021_-_TEAM_3.mp4", "duration": "7:17"},
-    {"title": "DUB 2021 - TEAM 4", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720734/DUB_2021_-_TEAM_4.mp4", "duration": "4:56"},
-    {"title": "DUB 2022 - PRIME 1", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795552106/DUB_2022_-_PRIME_1_qkntvf.mp4", "duration": "16:40"},
-    {"title": "DUB 2022 - PRIME 2", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795552104/DUB_2022_-_PRIME_2_cm0ixx.mp4", "duration": "15:05"},
-    {"title": "DUB 2022 - PRIME 3", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795552105/DUB_2022_-_PRIME_3_a85rzj.mp4", "duration": "14:26"},
-    {"title": "DUB 2022 - PRIME 4", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795553454/Dub_2022_-_Prime_4_pkqgpq.mp4", "duration": "17:07"},
-    {"title": "DUB 2022 - TEAM 1", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720465/DUB_2022_-_TEAM_1.mp4", "duration": "8:11"},
-    {"title": "DUB 2022 - TEAM 2", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720449/DUB_2022_-_TEAM_2.mp4", "duration": "1:26"},
-    {"title": "DUB 2022 - TEAM 3", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720470/DUB_2022_-_TEAM_3.mp4", "duration": "7:46"}
+    {"title": "DUB 2019 - SNK", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/DUB_2019_-_SNK_pzskep.mp4", "duration": "6:50"},
+    {"title": "DUB 2020 - CLASS", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/DUB_2020_-_CLASS_ph01pg.mp4", "duration": "16:02"},
+    {"title": "DUB 2021 - TEAM 1", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/DUB_2021_-_TEAM_1.mp4", "duration": "10:45"},
+    {"title": "DUB 2021 - TEAM 2", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_DUB_DREAM_TEAM_FINAL.mp4", "duration": "9:18"},
+    {"title": "DUB 2021 - TEAM 3", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/DUB_2021_-_TEAM_3.mp4", "duration": "7:17"},
+    {"title": "DUB 2021 - TEAM 4", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/DUB_2021_-_TEAM_4.mp4", "duration": "4:56"},
+    {"title": "DUB 2022 - PRIME 1", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/DUB_2022_-_PRIME_1_qkntvf.mp4", "duration": "16:40"},
+    {"title": "DUB 2022 - PRIME 2", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/DUB_2022_-_PRIME_2_cm0ixx.mp4", "duration": "15:05"},
+    {"title": "DUB 2022 - PRIME 3", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/DUB_2022_-_PRIME_3_a85rzj.mp4", "duration": "14:26"},
+    {"title": "DUB 2022 - PRIME 4", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Dub_2022_-_Prime_4_pkqgpq.mp4", "duration": "17:07"},
+    {"title": "DUB 2022 - TEAM 1", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/DUB_2022_-_TEAM_1.mp4", "duration": "8:11"},
+    {"title": "DUB 2022 - TEAM 2", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/DUB_2022_-_TEAM_2.mp4", "duration": "1:26"},
+    {"title": "DUB 2022 - TEAM 3", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/DUB_2022_-_TEAM_3.mp4", "duration": "7:46"}
   ] },
   { id: "news", tone: "#f4ce78", wash: "#765726", label: "MOF NEWS", videos: [
-    {"title": "MOF NEWS 1", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795557579/Mof_News_1_wjq6oj.mp4", "duration": "12:12"},
-    {"title": "MOF NEWS 2", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795557575/Mof_News_2_lpa68j.mp4", "duration": "17:06"},
-    {"title": "MOF NEWS 3", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556922/MOF_NEWS_3_uu1wdi.mp4", "duration": "8:16"},
-    {"title": "MOF NEWS 4", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556942/MOF_NEWS_4_bktsbf.mp4", "duration": "7:41"},
-    {"title": "MOF NEWS 5", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556914/MOF_NEWS_5_blwktr.mp4", "duration": "5:29"}
+    {"title": "MOF NEWS 1", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Mof_News_1_wjq6oj.mp4", "duration": "12:12", "introEnd": 72},
+    {"title": "MOF NEWS 2", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Mof_News_2_lpa68j.mp4", "duration": "17:06", "introEnd": 71},
+    {"title": "MOF NEWS 3", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_NEWS_3_uu1wdi.mp4", "duration": "8:16"},
+    {"title": "MOF NEWS 4", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_NEWS_4_bktsbf.mp4", "duration": "7:41"},
+    {"title": "MOF NEWS 5", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_NEWS_5_blwktr.mp4", "duration": "5:29"}
   ] },
   { id: "live", tone: "#86e7bf", wash: "#2d674f", label: "MOF LIVE", videos: [
-    {"title": "MOF COMMENTS P1 (19.03.2020)", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795553029/19.03.2020_TOP_MOF_COMMENTS_LIVE_PART_1_s51fa3.mp4", "duration": "44:22"},
-    {"title": "MOF COMMENTS P2 (19.03.2020)", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795553020/19.03.2020_TOP_MOF_COMMENTS_LIVE_PART_2_pcbl44.mp4", "duration": "21:36"},
-    {"title": "MOF COMMENTS P3 (22.03.2020)", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795555348/22_03_2020_TOP_MOF_Comments_LIVE_zti4cv.mp4", "duration": "109:40"},
-    {"title": "TALENT SHOW 1 (24.03.2020)", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795560765/Talent-Show-2020-03-24-compressed_jktfa7.mp4", "duration": "112:36"},
-    {"title": "TALENT SHOW 2 (27.06.2020)", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795560769/Talent-Show-2020-06-27-compressed_reil8w.mp4", "duration": "123:28"},
-    {"title": "MOF LIVE 1 (21.06.2020)", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795559312/21-06-2020-compressed_xjwwcn.mp4", "duration": "138:26"},
-    {"title": "MOF LIVE 2 (25.07.2020)", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795558467/25-07-2020-compressed_wjfaye.mp4", "duration": "129:49"}
+    {"title": "MOF COMMENTS P1 (19.03.2020)", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/19.03.2020_TOP_MOF_COMMENTS_LIVE_PART_1_s51fa3.mp4", "duration": "44:22", "introEnd": 42},
+    {"title": "MOF COMMENTS P2 (19.03.2020)", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/19.03.2020_TOP_MOF_COMMENTS_LIVE_PART_2_pcbl44.mp4", "duration": "21:36", "startNote": "هادي تتمة للايف الأول"},
+    {"title": "MOF COMMENTS P3 (22.03.2020)", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/22_03_2020_TOP_MOF_Comments_LIVE_zti4cv.mp4", "duration": "109:40", "introEnd": 118},
+    {"title": "TALENT SHOW 1 (24.03.2020)", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Talent-Show-2020-03-24-compressed_jktfa7.mp4", "duration": "112:36", "introEnd": 20},
+    {"title": "TALENT SHOW 2 (27.06.2020)", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Talent-Show-2020-06-27-compressed_reil8w.mp4", "duration": "123:28", "introEnd": 32},
+    {"title": "MOF LIVE 1 (21.06.2020)", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/21-06-2020-compressed_xjwwcn.mp4", "duration": "138:26", "introEnd": 64},
+    {"title": "MOF LIVE 2 (25.07.2020)", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/25-07-2020-compressed_wjfaye.mp4", "duration": "129:49", "introEnd": 215}
   ] },
   { id: "call", tone: "#91baff", wash: "#344f82", label: "MOF CALL", title: "المكالمة الموفية", videos: [
-    {"title": "المكالمة الموفية - الحلقة الأولى", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795552929/%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D9%81%D9%8A%D8%A9_-_%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9_1_ctyuoz.mp4", "duration": "10:39"},
-    {"title": "المكالمة الموفية - الحلقة الثانية", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795552414/%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D9%81%D9%8A%D8%A9_-_%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9_2_e7se2i.mp4", "duration": "5:51"},
-    {"title": "المكالمة الموفية - الحلقة الثالثة", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795552411/%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D9%81%D9%8A%D8%A9_-_%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9_3_fwgibl.mp4", "duration": "7:26"},
-    {"title": "المكالمة الموفية - الحلقة الرابعة", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795552411/%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D9%81%D9%8A%D8%A9_-_%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9_4_twwzw0.mp4", "duration": "6:59"},
-    {"title": "المكالمة الموفية - الحلقة الخامسة", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795552720/%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D9%81%D9%8A%D8%A9_-_%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9_5_yewcap.mp4", "duration": "9:41"},
-    {"title": "المكالمة الموفية - الحلقة السادسة", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795552418/%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D9%81%D9%8A%D8%A9_-_%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9_6_hvvwn7.mp4", "duration": "7:07"},
-    {"title": "المكالمة الموفية - الحلقة الأخيرة", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795552418/%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D9%81%D9%8A%D8%A9_-_%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9_7_cvrqp1.mp4", "duration": "7:45"}
+    {"title": "المكالمة الموفية - الحلقة الأولى", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D9%81%D9%8A%D8%A9_-_%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9_1_ctyuoz.mp4", "duration": "10:39"},
+    {"title": "المكالمة الموفية - الحلقة الثانية", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D9%81%D9%8A%D8%A9_-_%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9_2_e7se2i.mp4", "duration": "5:51"},
+    {"title": "المكالمة الموفية - الحلقة الثالثة", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D9%81%D9%8A%D8%A9_-_%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9_3_fwgibl.mp4", "duration": "7:26"},
+    {"title": "المكالمة الموفية - الحلقة الرابعة", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D9%81%D9%8A%D8%A9_-_%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9_4_twwzw0.mp4", "duration": "6:59"},
+    {"title": "المكالمة الموفية - الحلقة الخامسة", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D9%81%D9%8A%D8%A9_-_%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9_5_yewcap.mp4", "duration": "9:41"},
+    {"title": "المكالمة الموفية - الحلقة السادسة", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D9%81%D9%8A%D8%A9_-_%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9_6_hvvwn7.mp4", "duration": "7:07"},
+    {"title": "المكالمة الموفية - الحلقة الأخيرة", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A9_%D8%A7%D9%84%D9%85%D9%88%D9%81%D9%8A%D8%A9_-_%D8%A7%D9%84%D8%AD%D9%84%D9%82%D8%A9_7_cvrqp1.mp4", "duration": "7:45"}
   ] },
   { id: "serie", tone: "#ff8d82", wash: "#77383c", label: "MOF SERIE", title: "شبحان و روح واحدة", videos: [
-    {"title": "شبحان و روح واحدة - الحلقة الأولى", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720005/two_ghosts_and_one_spirit_-_01.mp4", "duration": "8:09"},
-    {"title": "شبحان و روح واحدة - الحلقة الثانية", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720007/two_ghosts_and_one_spirit_-_02.mp4", "duration": "13:25"},
-    {"title": "شبحان و روح واحدة - الحلقة الثالثة", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720007/two_ghosts_and_one_spirit_-_03.mp4", "duration": "9:55"},
-    {"title": "شبحان و روح واحدة - الحلقة الرابعة", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720007/two_ghosts_and_one_spirit_-_04.mp4", "duration": "10:02"},
-    {"title": "شبحان و روح واحدة - الحلقة الخامسة", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720017/two_ghosts_and_one_spirit_-_05.mp4", "duration": "20:11"}
+    {"title": "شبحان و روح واحدة - الحلقة الأولى", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/two_ghosts_and_one_spirit_-_01.mp4", "duration": "8:09"},
+    {"title": "شبحان و روح واحدة - الحلقة الثانية", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/two_ghosts_and_one_spirit_-_02.mp4", "duration": "13:25"},
+    {"title": "شبحان و روح واحدة - الحلقة الثالثة", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/two_ghosts_and_one_spirit_-_03.mp4", "duration": "9:55"},
+    {"title": "شبحان و روح واحدة - الحلقة الرابعة", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/two_ghosts_and_one_spirit_-_04.mp4", "duration": "10:02"},
+    {"title": "شبحان و روح واحدة - الحلقة الخامسة", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/two_ghosts_and_one_spirit_-_05.mp4", "duration": "20:11"}
   ] },
   { id: "stories", tone: "#f6a9ed", wash: "#71376f", label: "MOF STORIES", videos: [
-    {"title": "MOF STORIES - Teaser", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795718282/MOF_STORIES_Pv.mp4", "duration": "0:15"},
-    {"title": "MOF STORIES - EP01", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795718296/MOF_Stories_-_EP01.mp4", "duration": "11:43"},
-    {"title": "MOF STORIES - EP02", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795718290/MOF_Stories_-_EP02.mp4", "duration": "8:45"},
-    {"title": "MOF STORIES - EP03", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795718293/MOF_Stories_-_EP03.mp4", "duration": "13:03"},
-    {"title": "MOF STORIES - EP04", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795718293/MOF_Stories_-_EP04.mp4", "duration": "8:48"},
-    {"title": "MOF STORIES - EP05", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795554197/MOF_Stories_-_EP05_pdowkk.mp4", "duration": "12:39"}
+    {"title": "MOF STORIES - Teaser", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_STORIES_Pv.mp4", "duration": "0:15"},
+    {"title": "MOF STORIES - EP01", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_Stories_-_EP01.mp4", "duration": "11:43"},
+    {"title": "MOF STORIES - EP02", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_Stories_-_EP02.mp4", "duration": "8:45"},
+    {"title": "MOF STORIES - EP03", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_Stories_-_EP03.mp4", "duration": "13:03"},
+    {"title": "MOF STORIES - EP04", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_Stories_-_EP04.mp4", "duration": "8:48"},
+    {"title": "MOF STORIES - EP05", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_Stories_-_EP05_pdowkk.mp4", "duration": "12:39"}
   ] },
   { id: "comments", tone: "#c7df87", wash: "#536639", label: "MOF COMMENTS", title: "TOP MOF COMMENTS", videos: [
-    {"title": "Top Mof Comments 1", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720142/Top_Mof_Comments_1.mp4", "duration": "6:10"},
-    {"title": "Top Mof Comments 2", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720136/Top_Mof_Comments_2.mp4", "duration": "5:56"},
-    {"title": "Top Mof Comments 3", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720145/Top_Mof_Comments_3.mp4", "duration": "5:28"},
-    {"title": "Top Mof Comments 4", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720153/Top_Mof_Comments_4.mp4", "duration": "8:02"},
-    {"title": "Top Mof Comments 5", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795554743/Top_Mof_Comments_5_m2yfsm.mp4", "duration": "7:31"}
+    {"title": "Top Mof Comments 1", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Top_Mof_Comments_1.mp4", "duration": "6:10"},
+    {"title": "Top Mof Comments 2", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Top_Mof_Comments_2.mp4", "duration": "5:56"},
+    {"title": "Top Mof Comments 3", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Top_Mof_Comments_3.mp4", "duration": "5:28"},
+    {"title": "Top Mof Comments 4", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Top_Mof_Comments_4.mp4", "duration": "8:02"},
+    {"title": "Top Mof Comments 5", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Top_Mof_Comments_5_m2yfsm.mp4", "duration": "7:31"}
   ] },
   { id: "voice-over", tone: "#9caaff", wash: "#414b81", label: "MOF VOICE OVER", videos: [
-    {"title": "العابر الأخير", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795555420/%D8%A7%D9%84%D8%B9%D8%A7%D8%A8%D8%B1_%D8%A7%D9%84%D8%A3%D8%AE%D9%8A%D8%B1_lh4n5r.mp4", "duration": "2:03"},
-    {"title": "كفاح روح", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795561734/kifah-rouh_j3vj75.mp4", "duration": "10:55"},
-    {"title": "أفضل 5 أفلام موسيقية", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720598/TOP_5_MUSICAL_MOVIES_-_compressed.mp4", "duration": "11:10"}
+    {"title": "العابر الأخير", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Al-Aabir-Al-Akhir-FastStart.mp4", "duration": "2:03"},
+    {"title": "كفاح روح", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/kifah-rouh_j3vj75.mp4", "duration": "10:55"},
+    {"title": "أفضل 5 أفلام موسيقية", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/TOP_5_MUSICAL_MOVIES_-_compressed.mp4", "duration": "11:10"}
   ] },
   { id: "randoms", tone: "#ffb38d", wash: "#794a45", label: "MOF RANDOMS", title: "عشوائيات", videos: [
-    {"title": "Wissada chan Review 1", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556413/Wissada_chan_Review_di93l4.mp4", "duration": "2:51"},
-    {"title": "Wissada chan Review 2", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556474/Wissada_Chan_-_REVIEW_bvi4s0.mp4", "duration": "6:28"},
-    {"title": "MOF Anniversary 2019", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556456/MOF_anniversary_2019_igonb8.mp4", "duration": "4:01"},
-    {"title": "STORY TIME", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556610/STORY_TIME_z8yvp7.mp4", "duration": "4:36"},
-    {"title": "MOF BUZZ 01", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556421/mof_buz_1_rktazf.mp4", "duration": "2:15"},
-    {"title": "MOF BUZZ 02", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556410/mof_buzz_2_du787s.mp4", "duration": "1:15"},
-    {"title": "Control all", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556463/control_all_iis4o2.mp4", "duration": "4:44"},
-    {"title": "Makeup shippuden", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556362/makeup_shippuden_gbhoqj.mp4", "duration": "1:30"},
-    {"title": "SNK O.Meme", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556240/snk_meme_2018_dzcdpi.mp4", "duration": "3:32"},
-    {"title": "Ozil Dance", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556417/%D8%A3%D9%88%D8%B2%D9%8A%D9%84_%D9%84%D9%85%D8%B1%D9%8A%D9%88%D9%84_zwiwj8.mp4", "duration": "2:08"},
-    {"title": "Ozil Dreams", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556413/ezgif-2-8b1f63784f65_pdqipe.mp4", "duration": "1:59"},
-    {"title": "Ozil Fghunssi", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556232/Ozil_Fghunssi_csqas9.mp4", "duration": "0:23"},
-    {"title": "Attack on Ozil", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556320/Attack_on_Ozil_spp4db.mp4", "duration": "0:51"},
-    {"title": "Benchlikha Possible", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556466/KIM_OZIL_b8djnw.mp4", "duration": "0:59"},
-    {"title": "Missing Ozil", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556445/%D8%A3%D9%88%D8%B2%D9%8A%D9%84_%D9%85%D9%81%D9%82%D9%88%D8%AF_e5ttov.mp4", "duration": "0:54"},
-    {"title": "Dub out of context", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556404/ezgif-5-5ee7bfc5b1_odu08q.mp4", "duration": "0:44"},
-    {"title": "MOF DARK INTRO", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556483/DARK_esuyag.mp4", "duration": "1:23"},
-    {"title": "V.Saga (Dub)", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556477/V.Saga_Dub_iobui1.mp4", "duration": "1:22"},
-    {"title": "D.Note (DUB)", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556441/D.N_DUB_a9fh1d.mp4", "duration": "0:46"},
-    {"title": "SNK Alt DUB", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556606/DUB_com_rm92aq.mp4", "duration": "3:32"},
-    {"title": "Aymane Dub", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556452/aymandub_ybccio.mp4", "duration": "4:47"},
-    {"title": "Twist away", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556484/Twist_away_kynm5o.mp4", "duration": "1:34"},
-    {"title": "M.Humburger", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556245/Humburger_q3rna9.mp4", "duration": "0:52"},
-    {"title": "MOF GREAT WARS", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556246/mof_wars_zham9b.mp4", "duration": "1:35"},
-    {"title": "Ozil out of context", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556428/Ozil_out_of_context_aihokg.mp4", "duration": "0:32"},
-    {"title": "OZIL KHAMASS", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556234/OZIL_KHAMASS_upxfiq.mp4", "duration": "0:17"},
-    {"title": "Mof Anime Awards", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556430/Mof_Anime_Awards_vbfwgx.mp4", "duration": "19:02"},
-    {"title": "Dragon ball M.Review", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556475/Dbz-review_dikplq.mp4", "duration": "5:09"},
-    {"title": "Lionel Ozil", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556252/Lionel_Ozil_ntnmqd.mp4", "duration": "0:40"}
+    {"title": "Wissada chan Review 1", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Wissada_chan_Review_di93l4.mp4", "duration": "2:51"},
+    {"title": "Wissada chan Review 2", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Wissada_Chan_-_REVIEW_bvi4s0.mp4", "duration": "6:28"},
+    {"title": "MOF Anniversary 2019", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_anniversary_2019_igonb8.mp4", "duration": "4:01"},
+    {"title": "STORY TIME", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/STORY_TIME_z8yvp7.mp4", "duration": "4:36"},
+    {"title": "MOF BUZZ 01", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/mof_buz_1_rktazf.mp4", "duration": "2:15"},
+    {"title": "MOF BUZZ 02", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/mof_buzz_2_du787s.mp4", "duration": "1:15"},
+    {"title": "Control all", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/control_all_iis4o2.mp4", "duration": "4:44"},
+    {"title": "Makeup shippuden", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/makeup_shippuden_gbhoqj.mp4", "duration": "1:30"},
+    {"title": "SNK O.Meme", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/snk_meme_2018_dzcdpi.mp4", "duration": "3:32"},
+    {"title": "Ozil Dance", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/%D8%A3%D9%88%D8%B2%D9%8A%D9%84_%D9%84%D9%85%D8%B1%D9%8A%D9%88%D9%84_zwiwj8.mp4", "duration": "2:08"},
+    {"title": "Ozil Dreams", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/ezgif-2-8b1f63784f65_pdqipe.mp4", "duration": "1:59"},
+    {"title": "Ozil Fghunssi", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Ozil_Fghunssi_csqas9.mp4", "duration": "0:23"},
+    {"title": "Attack on Ozil", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Attack_on_Ozil_spp4db.mp4", "duration": "0:51"},
+    {"title": "Benchlikha Possible", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/KIM_OZIL_b8djnw.mp4", "duration": "0:59"},
+    {"title": "Missing Ozil", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/%D8%A3%D9%88%D8%B2%D9%8A%D9%84_%D9%85%D9%81%D9%82%D9%88%D8%AF_e5ttov.mp4", "duration": "0:54"},
+    {"title": "Dub out of context", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/ezgif-5-5ee7bfc5b1_odu08q.mp4", "duration": "0:44"},
+    {"title": "MOF DARK INTRO", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/DARK_esuyag.mp4", "duration": "1:23"},
+    {"title": "V.Saga (Dub)", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/V.Saga_Dub_iobui1.mp4", "duration": "1:22"},
+    {"title": "D.Note (DUB)", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/D.N_DUB_a9fh1d.mp4", "duration": "0:46"},
+    {"title": "SNK Alt DUB", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/DUB_com_rm92aq.mp4", "duration": "3:32"},
+    {"title": "Aymane Dub", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/aymandub_ybccio.mp4", "duration": "4:47"},
+    {"title": "Twist away", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Twist_away_kynm5o.mp4", "duration": "1:34"},
+    {"title": "M.Humburger", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Humburger_q3rna9.mp4", "duration": "0:52"},
+    {"title": "MOF GREAT WARS", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/mof_wars_zham9b.mp4", "duration": "1:35"},
+    {"title": "Ozil out of context", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Ozil_out_of_context_aihokg.mp4", "duration": "0:32"},
+    {"title": "OZIL KHAMASS", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/OZIL_KHAMASS_upxfiq.mp4", "duration": "0:17"},
+    {"title": "Mof Anime Awards", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Mof_Anime_Awards_vbfwgx.mp4", "duration": "19:02"},
+    {"title": "Dragon ball M.Review", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Dbz-review_dikplq.mp4", "duration": "5:09"},
+    {"title": "Lionel Ozil", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Lionel_Ozil_ntnmqd.mp4", "duration": "0:40"}
   ] },
   { id: "messenger-suff", tone: "#60c6ff", wash: "#164b83", label: "MESSENGER SUFF", videos: [
     {"title": "3ASSIR DUB 1", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/3ASSIR%20DUB%201.mp4"},
@@ -133,7 +133,7 @@ const collections = [
     {"title": "3ASSIR DUB 5", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/3ASSIR%20DUB%205.mp4"},
     {"title": "3ASSIR DUB 6", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/3ASSIR%20DUB%206.mp4"},
     {"title": "3ASSIR DUB 7", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/3ASSIR%20DUB%207.mp4"},
-    {"title": "3ASSIR DUB 8", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/3ASSIR%20DUB%208.mp4"},
+    {"title": "3ASSIR DUB 8", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/3Assir%20Dub%208.mp4"},
     {"title": "AVATAR HANAE", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/AVATAR%20HANAE.mp4"},
     {"title": "AYMANE EL KATI", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/AYMANE%20EL%20KATI.mp4"},
     {"title": "CUISINE 1", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/CUISINE%201.mp4"},
@@ -152,8 +152,10 @@ const collections = [
     {"title": "RAP ITZMAF", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/RAP%20ITZMAF.mp4"},
     {"title": "RAP MERI EMU", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/RAP%20MERI%20EMU.mp4"},
     {"title": "SHIT VIDEO", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/SHIT%20VIDEO.mp4"},
-    {"title": "SUVIVORS NEWS", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/SUVIVORS%20NEWS.mp4"},
-    {"title": "YOUSRA RAP", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/YOUSRA%20RAP.mp4"}
+    {"title": "SUVIVORS NEWS", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/Suvivors%20News.mp4"},
+    {"title": "YOUSRA RAP", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/YOUSRA%20RAP.mp4"},
+    {"title": "Yousra Joke ( From Stream )", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/Yousra%20Joke%20(%20From%20Stream%20).mp4"},
+    {"title": "Khadija Joke ( From Stream )", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/Khadija%20Joke%20(%20From%20Stream%20).mp4"}
   ] }
 ];
 
@@ -172,6 +174,12 @@ function observeMediaQuery(query, listener) {
 function animateIfSupported(element, frames, options) {
   if (typeof element.animate !== "function") return null;
   try { return element.animate(frames, options); } catch (_) { return null; }
+}
+function playMedia(media, onError = () => {}) {
+  try {
+    const result = media.play();
+    if (result && typeof result.catch === "function") result.catch(onError);
+  } catch (error) { onError(error); }
 }
 let fallbackWorkEntry = false;
 function writeArchiveRoute(destination, state, replace = false) {
@@ -216,16 +224,16 @@ addTickerMessage(true);
 for (let repeat = 0; repeat < 9; repeat++) addTickerMessage();
 replaceContents(tickerTrack, tickerGroup, tickerGroup.cloneNode(true));
 const secretCollection = {id:"deep-web",label:"DEEP WEB",tone:"#60f4d8",wash:"#195361",videos:[
-  {"title": "CLASSIFIED 01", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720949/VID-20210205-WA0095.mp4"},
-  {"title": "CLASSIFIED 02", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720942/VID-20210615-WA0016.mp4"},
-  {"title": "CLASSIFIED 03", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720943/VID-20211106-WA0157.mp4"},
-  {"title": "CLASSIFIED 04", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720941/VID-20200613-WA0141.mp4"},
-  {"title": "CLASSIFIED 05", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720941/VID-20201005-WA0135.mp4"},
-  {"title": "CLASSIFIED 06", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720941/VID-20201117-WA0006.mp4"},
-  {"title": "CLASSIFIED 07", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720940/VID-20220105-WA0042.mp4"},
-  {"title": "CLASSIFIED 08", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720940/VID-20211119-WA0092.mp4"},
-  {"title": "CLASSIFIED 09", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720940/VID-20211130-WA0075.mp4"},
-  {"title": "CLASSIFIED 10", "src": "https://res.cloudinary.com/mrheyuzx/video/upload/v1795720939/VID-20211120-WA0042.mp4"}
+  {"title": "CLASSIFIED 01", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/VID-20210205-WA0095.mp4"},
+  {"title": "CLASSIFIED 02", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/VID-20210615-WA0016.mp4"},
+  {"title": "CLASSIFIED 03", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/VID-20211106-WA0157.mp4"},
+  {"title": "CLASSIFIED 04", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/VID-20200613-WA0141.mp4"},
+  {"title": "CLASSIFIED 05", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/VID-20201005-WA0135.mp4"},
+  {"title": "CLASSIFIED 06", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/VID-20201117-WA0006.mp4"},
+  {"title": "CLASSIFIED 07", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/VID-20220105-WA0042.mp4"},
+  {"title": "CLASSIFIED 08", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/VID-20211119-WA0092.mp4"},
+  {"title": "CLASSIFIED 09", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/VID-20211130-WA0075.mp4"},
+  {"title": "CLASSIFIED 10", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/VID-20211120-WA0042.mp4"}
 ]};
 const home = byId("home-view");
 const collectionView = byId("collection-view");
@@ -358,6 +366,27 @@ const fullscreenButton = byId("player-fullscreen");
 const playerScreen = byId("player-screen");
 const playerClock = byId("player-clock");
 const replayButton = byId("player-replay");
+const introJumpButton = byId("player-intro-jump");
+const introJumpLabel = byId("player-intro-jump-label");
+const startNote = byId("player-start-note");
+let pendingStartNote = "";
+let startNoteTimer;
+function clearStartNote() {
+  clearTimeout(startNoteTimer);
+  pendingStartNote = "";
+  startNote.hidden = true;
+}
+player.addEventListener("playing", () => {
+  if (!pendingStartNote || player.hidden) return;
+  startNote.textContent = pendingStartNote;
+  pendingStartNote = "";
+  startNote.hidden = false;
+  clearTimeout(startNoteTimer);
+  startNoteTimer = setTimeout(() => { startNote.hidden = true; }, 10000);
+});
+let introEnd = 0;
+let pendingIntroJump = 0;
+let introJumpFadeTimer;
 const mobileView = matchMedia("(max-width:899px), (hover:none) and (pointer:coarse)");
 let selectedDuration = 0;
 let scrubbing = false;
@@ -375,7 +404,53 @@ function formatTime(seconds) {
   return hours ? hours + ":" + String(minutes).padStart(2, "0") + ":" + remainder : minutes + ":" + remainder;
 }
 
+function resetIntroJump() {
+  clearTimeout(introJumpFadeTimer);
+  introJumpButton.hidden = true;
+  introJumpButton.classList.remove("is-fading");
+  introJumpButton.disabled = false;
+}
+function syncIntroJump() {
+  if (player.hidden || !introEnd || pendingIntroJump || player.ended) {
+    resetIntroJump();
+    return;
+  }
+  if (player.currentTime >= introEnd) {
+    if (!introJumpButton.hidden && !introJumpButton.classList.contains("is-fading")) {
+      introJumpButton.disabled = true;
+      introJumpButton.classList.add("is-fading");
+      introJumpFadeTimer = setTimeout(resetIntroJump, 350);
+    }
+    return;
+  }
+  clearTimeout(introJumpFadeTimer);
+  introJumpButton.classList.remove("is-fading");
+  introJumpButton.disabled = false;
+  introJumpButton.hidden = false;
+}
+function applyIntroJump() {
+  if (!pendingIntroJump || player.readyState < HTMLMediaElement.HAVE_METADATA) return;
+  const target = pendingIntroJump;
+  pendingIntroJump = 0;
+  try {
+    const duration = player.duration;
+    player.currentTime = Number.isFinite(duration) ? Math.min(target, Math.max(0, duration - .1)) : target;
+  } catch (_) {}
+  syncPlayer();
+}
+introJumpButton.addEventListener("click", () => {
+  if (!introEnd || player.hidden || player.currentTime >= introEnd || introJumpButton.disabled) return;
+  pendingIntroJump = introEnd;
+  syncIntroJump();
+  applyIntroJump();
+  // Continue playback after jumping, including when the visitor taps before metadata loads.
+  playMedia(player, () => {});
+  showTools();
+});
+player.addEventListener("loadedmetadata", applyIntroJump);
+
 function syncPlayer() {
+  syncIntroJump();
   replayButton.hidden = !player.ended || !player.hasAttribute("src");
   const duration = playbackDuration();
   const progress = duration ? Math.min(1, player.currentTime / duration) : 0;
@@ -400,7 +475,7 @@ function syncPlayer() {
 }
 
 function togglePlayback() {
-  if (player.paused || player.ended) player.play().catch(() => {});
+  if (player.paused || player.ended) playMedia(player, () => {});
   else {
     player.pause();
     // On mobile, resume audio in the same user gesture as the pause tap.
@@ -415,7 +490,7 @@ playButton.addEventListener("click", togglePlayback);
 replayButton.addEventListener("click", () => {
   player.currentTime = 0;
   replayButton.hidden = true;
-  player.play().catch(() => {});
+  playMedia(player, () => {});
   showTools();
 });
 let wakeTouch = false;
@@ -475,11 +550,18 @@ function skipAhead(seconds) {
   player.currentTime = Math.max(0, Math.min(Math.max(0, duration - .1), player.currentTime + seconds));
   syncPlayer();
 }
-player.addEventListener("pointerup", (event) => {
-  if (!mobileView.matches || event.pointerType === "mouse") return;
+function mobileEdgeTap(clientX, clientY) {
+  if (!mobileView.matches || player.hidden) return;
   const bounds = player.getBoundingClientRect();
   const now = performance.now();
-  const side = event.clientX > bounds.left + bounds.width / 2 ? "right" : "left";
+  let isRight = clientX > bounds.left + bounds.width / 2;
+  if (playerScreen.classList.contains("is-expanded")) {
+    if (playerScreen.hasAttribute("data-landscape") && matchMedia("(orientation:portrait)").matches)
+      isRight = clientY > bounds.top + bounds.height / 2;
+    else if (playerScreen.hasAttribute("data-portrait") && matchMedia("(orientation:landscape)").matches)
+      isRight = clientY < bounds.top + bounds.height / 2;
+  }
+  const side = isRight ? "right" : "left";
   consecutiveEdgeTaps = side === lastTapSide && now - lastEdgeTap < 420 ? consecutiveEdgeTaps + 1 : 1;
   lastEdgeTap = now;
   lastTapSide = side;
@@ -489,7 +571,19 @@ player.addEventListener("pointerup", (event) => {
     showSkipHint(step, (consecutiveEdgeTaps - 1) * 5, side);
   }
   showTools();
-});
+}
+if (typeof window.PointerEvent === "function") {
+  player.addEventListener("pointerup", event => {
+    if (event.pointerType !== "mouse") mobileEdgeTap(event.clientX, event.clientY);
+  });
+} else {
+  player.addEventListener("touchend", event => {
+    if (event.changedTouches.length === 1 && event.touches.length === 0) {
+      const touch = event.changedTouches[0];
+      mobileEdgeTap(touch.clientX, touch.clientY);
+    }
+  }, { passive: true });
+}
 document.addEventListener("keydown", (event) => {
   if (mobileView.matches || player.hidden || !player.hasAttribute("src")) return;
   if (event.altKey || event.ctrlKey || event.metaKey) return;
@@ -577,13 +671,20 @@ function updateFullscreen(fallback = false) {
 
 let fullscreenHistoryGuard = false;
 let fullscreenReturnHash = "";
+let fullscreenMarkerHash = "";
 let ignoreFullscreenHash = "";
 function guardFullscreenBack() {
   if (fullscreenHistoryGuard || !mobileView.matches) return;
   fullscreenReturnHash = location.hash;
   // A distinct history URL survives mobile in-app browsers that coalesce equal URLs.
-  history.pushState({ ...(history.state || {}), mofFullscreen: true }, "", fullscreenReturnHash + "/fullscreen");
+  fullscreenMarkerHash = fullscreenReturnHash + "/fullscreen";
   fullscreenHistoryGuard = true;
+  try {
+    history.pushState({ ...(history.state || {}), mofFullscreen: true }, "", fullscreenMarkerHash);
+  } catch (_) {
+    try { location.hash = fullscreenMarkerHash; }
+    catch (_) { fullscreenHistoryGuard = false; }
+  }
 }
 function consumeFullscreenBack() {
   if (!fullscreenHistoryGuard) return;
@@ -591,13 +692,15 @@ function consumeFullscreenBack() {
   ignoreFullscreenHash = fullscreenReturnHash;
   history.back();
 }
-window.addEventListener("popstate", () => {
-  if (!fullscreenHistoryGuard) return;
+function handleFullscreenHistory() {
+  if (!fullscreenHistoryGuard || location.hash === fullscreenMarkerHash) return false;
   fullscreenHistoryGuard = false;
   ignoreFullscreenHash = fullscreenReturnHash;
   if (document.fullscreenElement === playerScreen) document.exitFullscreen().catch(() => updateFullscreen());
   else updateFullscreen();
-});
+  return location.hash === fullscreenReturnHash;
+}
+window.addEventListener("popstate", handleFullscreenHistory);
 
 async function exitPlayerFullscreen() {
   consumeFullscreenBack();
@@ -1430,7 +1533,7 @@ function startGameMusic(name) {
   gameMusic.loop = true;
   gameMusic.volume = 1;
   gameMusic.muted = !gameSound;
-  gameMusic.play().catch(() => {});
+  playMedia(gameMusic, () => {});
 }
 
 function sceneVoice(scene) {
@@ -1507,7 +1610,7 @@ function gameScene(id) {
     voiceAudio.addEventListener("waiting", waitForPlayback);
     voiceAudio.addEventListener("playing", clearStall);
     waitForPlayback();
-    voiceAudio.play().catch(finishVoice);
+    playMedia(voiceAudio, finishVoice);
   } else {
     showChoices();
   }
@@ -1670,7 +1773,7 @@ function syncArchiveMusic() {
   if (!archiveAudio.paused) return;
   fadeOnPlaying = resumeWithFade;
   archiveAudio.volume = fadeOnPlaying ? 0 : archiveMusicVolume;
-  archiveAudio.play().catch((error) => {
+  playMedia(archiveAudio, (error) => {
     if (error?.name === "NotAllowedError" && archiveMusicEnabled && !videoIsPlaying() && !gameDialog.hasAttribute("open") && mobilePageActive && !document.hidden) {
       archiveMusicNeedsGesture = true;
       updateMusicButton();
@@ -1692,7 +1795,7 @@ archiveAudio.addEventListener("playing", () => {
   const startedAt = performance.now();
   function fadeIn(now) {
     if (archiveAudio.paused) return;
-    const progress = Math.min(1, (now - startedAt) / archiveMusicFadeMs);
+    const progress = Math.max(0, Math.min(1, (now - startedAt) / archiveMusicFadeMs));
     archiveAudio.volume = archiveMusicVolume * progress;
     if (progress < 1) fadeFrame = requestAnimationFrame(fadeIn);
   }
@@ -1815,6 +1918,10 @@ for (const event of ["play", "pause", "ended", "emptied"]) {
 
 function clearPlayer() {
   clearTimeout(desktopClickTimer);
+  clearStartNote();
+  introEnd = 0;
+  pendingIntroJump = 0;
+  resetIntroJump();
   replayButton.hidden = true;
   selectedDuration = 0;
   if (playerScreen.classList.contains("is-expanded")) exitPlayerFullscreen().catch(() => {});
@@ -1824,6 +1931,7 @@ function clearPlayer() {
   closeGame();
   player.hidden = true;
   playerTools.hidden = true;
+  player.preload = "none";
   if (player.hasAttribute("src")) {
     player.pause();
     player.removeAttribute("src");
@@ -1891,10 +1999,18 @@ function renderPlaylist(videos, collectionId) {
       pendingSkipSeconds = 0;
       skipHint.classList.remove("visible");
       lastSeekValue = -1;
+      resetIntroJump();
+      introEnd = Number(video.introEnd) || 0;
+      introJumpLabel.textContent = collectionId === "news" ? "بداية الأخبار" : "إنطلاق اللايف";
+      pendingIntroJump = 0;
+      clearStartNote();
+      pendingStartNote = video.startNote || "";
+      // Metadata is requested only for the selected video (never the playlist).
+      player.preload = "metadata";
       player.dataset.originalSrc = video.src;
       player.src = mobileVideoSource(video.src);
       syncPlayer();
-      player.play().catch(() => {
+      playMedia(player, () => {
         // If autoplay is restricted, the play button stays available.
       });
     });
@@ -1902,31 +2018,42 @@ function renderPlaylist(videos, collectionId) {
     destination.append(item);
   }
 
-  const dub2022 = collectionId === "dub" ? videos.filter((video) => video.title.startsWith("DUB 2022 - ")) : [];
-  videos.forEach((video, index) => {
-    if (!dub2022.includes(video)) addEpisode(video, index, playlist);
-  });
-  if (!dub2022.length) return;
-
-  const item = document.createElement("li");
-  item.className = "dub-group";
-  const year = document.createElement("details");
-  const title = document.createElement("summary");
-  title.textContent = "MOF DUB 2022";
-  year.append(title);
-
-  for (const [group, prefix] of [["PRIMES", "PRIME "], ["FINALS", "TEAM "]]) {
-    const details = document.createElement("details");
-    const summary = document.createElement("summary");
-    const list = document.createElement("ol");
-    summary.textContent = group;
-    details.append(summary, list);
-    dub2022.filter((video) => video.title.startsWith("DUB 2022 - " + prefix))
-      .forEach((video, index) => addEpisode(video, index, list));
-    year.append(details);
+  if (collectionId !== "dub") {
+    videos.forEach((video, index) => addEpisode(video, index, playlist));
+    return;
   }
-  item.append(year);
-  playlist.append(item);
+
+  // Keep chronological groups and the existing 2022 PRIMES/FINALS structure.
+  for (const yearNumber of [2019, 2020, 2021, 2022]) {
+    const prefix = "DUB " + yearNumber + " - ";
+    const yearVideos = videos.filter(video => video.title.startsWith(prefix));
+    if (!yearVideos.length) continue;
+    const item = document.createElement("li");
+    item.className = "dub-group";
+    const year = document.createElement("details");
+    const title = document.createElement("summary");
+    title.textContent = "MOF DUB " + yearNumber;
+    year.append(title);
+    if (yearNumber === 2022) {
+      for (const [group, subPrefix] of [["PRIMES", "PRIME "], ["FINALS", "TEAM "]]) {
+        const details = document.createElement("details");
+        const summary = document.createElement("summary");
+        const list = document.createElement("ol");
+        summary.textContent = group;
+        details.append(summary, list);
+        yearVideos.filter(video => video.title.startsWith(prefix + subPrefix))
+          .forEach(video => addEpisode(video, videos.indexOf(video), list));
+        year.append(details);
+      }
+    } else {
+      const list = document.createElement("ol");
+      yearVideos.forEach(video => addEpisode(video, videos.indexOf(video), list));
+      year.append(list);
+    }
+    item.append(year);
+    playlist.append(item);
+  }
+
 }
 
 function renderRoute(moveFocus) {
@@ -1995,7 +2122,7 @@ player.addEventListener("error", () => {
     const position = player.currentTime;
     player.src = original;
     if (position > 0) player.currentTime = position;
-    player.play().catch(() => {});
+    playMedia(player, () => {});
     return;
   }
   playerError.textContent = "This video could not be loaded. Check its link or choose another video.";
@@ -2096,6 +2223,11 @@ document.addEventListener("click", (event) => {
   }
 });
 window.addEventListener("hashchange", () => {
+  if (fullscreenHistoryGuard && location.hash === fullscreenMarkerHash) return;
+  if (fullscreenHistoryGuard && handleFullscreenHistory()) {
+    ignoreFullscreenHash = "";
+    return;
+  }
   if (ignoreFullscreenHash && location.hash === ignoreFullscreenHash) {
     ignoreFullscreenHash = "";
     return;
@@ -2104,7 +2236,17 @@ window.addEventListener("hashchange", () => {
 });
 const reelMode = matchMedia("(min-width:900px) and (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)");
 const reelTrack = document.querySelector(".reel-track");
-const reelClips = ["tv-1", "dub-1", "tv-2", "dub-3", "tv-4", "dub-9", "tv-6"].map(id => ({
+const reelReducedMotion = matchMedia("(prefers-reduced-motion:reduce)");
+function shuffledReelIds() {
+  const ids = ["tv-1", "dub-1", "tv-2", "dub-3", "tv-4", "dub-9", "tv-6"];
+  // Shuffle once at load; both copies of the seamless reel use this same order.
+  for (let i = ids.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const previous = ids[i]; ids[i] = ids[j]; ids[j] = previous;
+  }
+  return ids;
+}
+const reelClips = shuffledReelIds().map(id => ({
   src: "./clips/"+id+".mp4", poster: "./clips/"+id+".jpg"
 }));
 const visibleReelPreviews = new Set();
@@ -2118,9 +2260,9 @@ const reelObserver = typeof IntersectionObserver === "function" ? new Intersecti
 }, {root: byId("home-view").querySelector(".hero-reel"), rootMargin: "0px 10%"}) : null;
 
 function syncPreviews() {
-  const shouldPlay = !document.hidden && !home.hidden;
+  const shouldPlay = !document.hidden && !home.hidden && !reelReducedMotion.matches;
   for (const preview of reelTrack.querySelectorAll("video")) {
-    if (shouldPlay && visibleReelPreviews.has(preview)) preview.play().catch(() => {});
+    if (shouldPlay && visibleReelPreviews.has(preview)) playMedia(preview, () => {});
     else preview.pause();
   }
 }
@@ -2160,12 +2302,13 @@ function setupReel() {
   syncPreviews();
 }
 observeMediaQuery(reelMode, setupReel);
+observeMediaQuery(reelReducedMotion, syncPreviews);
 document.addEventListener("visibilitychange", syncPreviews);
 let idleTimer;
 function showTools() {
   clearTimeout(idleTimer);
   playerTools.classList.remove("resting");
-  if (!player.hidden) idleTimer = setTimeout(() => playerTools.classList.add("resting"), 5000);
+  if (!player.hidden) idleTimer = setTimeout(() => playerTools.classList.add("resting"), 3000);
 }
 for (const event of ["pointermove","pointerdown","focusin","keydown"]) playerScreen.addEventListener(event,showTools);
 player.addEventListener("play",showTools);
