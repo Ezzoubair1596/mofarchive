@@ -5,7 +5,7 @@
 <meta name="google" content="notranslate">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <meta name="theme-color" content="#0d0a17">
-<meta name="description" content="Explore the twelve works of MOF Archive.">
+<meta name="description" content="Explore the works and videos of MOF Archive.">
 <title>MOF Archive</title>
 <link rel="icon" type="image/x-icon" href="./favicon.ico">
 <style>
@@ -287,6 +287,7 @@ body.game-open{overflow:hidden}
 }
 .has-work .atmosphere::after{animation:none}
 .player-surface{position:absolute;inset:0;display:grid;place-items:center}
+#player{object-fit:contain;object-position:50% 50%;max-width:100%;max-height:100%;background:#000}
 body.player-expanded{overflow:hidden}
 body.player-expanded .main{z-index:3}
 .screen.is-expanded{width:100%;height:100%;aspect-ratio:auto;border-radius:0;background:#000}
@@ -351,9 +352,68 @@ body.player-expanded .main{z-index:3}
     transform:translate(-50%,-50%) rotate(90deg);
   }
 }
+@media (orientation:landscape) {
+  .screen.is-expanded[data-portrait] .player-surface{
+    inset:50% auto auto 50%;width:100vh;height:100vw;width:100dvh;height:100dvw;
+    transform:translate(-50%,-50%) rotate(-90deg);
+  }
+}
+.messenger-entry{list-style:none;min-width:0}
+.messenger-launch.tile{--tone:#60c6ff;display:flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,#147abb,#075caa 85%);border:1px solid #76c5ff88;color:white;box-shadow:0 0 15px #0b9dff25,inset 0 1px 0 #ffffff22;min-height:44px}
+.messenger-launch .category-icon{flex:none;color:white;border:0;background:#ffffff19;border-radius:50%;width:38px;height:38px}
+.messenger-launch .category-icon svg{width:27px;height:27px;stroke-width:1.8}
+.messenger-launch strong{color:white;line-height:1.12;font-size:.89rem;letter-spacing:.025em}
+.messenger-launch .arrow{color:#e8faff;margin-inline-start:auto}
+.messenger-launch:hover,.messenger-launch:focus-visible{border-color:#ccf1ff;box-shadow:0 0 30px #28b9ff99;transform:translateY(-3px)}
+@media(min-width:900px) and (hover:hover) and (pointer:fine){
+  .collections{position:relative}
+  .messenger-entry{position:absolute;left:calc(100% + 10px);bottom:-47px;width:50px;height:50px;z-index:1}
+  .messenger-launch.tile{width:50px;height:50px;min-height:0;padding:0;border-radius:50%;gap:0;text-align:center;overflow:visible}
+  .messenger-launch.tile::after{display:none}
+  .messenger-launch .category-icon{width:31px;height:31px;background:transparent}
+  .messenger-launch .category-icon svg{width:27px;height:27px}
+  .messenger-launch strong{position:absolute;right:calc(100% + 7px);top:50%;transform:translate(7px,-50%);visibility:hidden;opacity:0;pointer-events:none;white-space:nowrap;font-size:.72rem;letter-spacing:.005em;line-height:1.1;padding:9px 10px;border-radius:12px;background:#102d49;border:1px solid #57aff5aa;color:#dcf3ff;box-shadow:0 4px 16px #030c255e;transition:opacity .22s,transform .22s,visibility .22s}
+  .messenger-launch:hover strong,.messenger-launch:focus-visible strong{visibility:visible;opacity:1;transform:translate(0,-50%)}
+  .messenger-launch .arrow{display:none}
+}
+@media(min-width:900px) and (max-width:1279px) and (hover:hover) and (pointer:fine){.collections{margin-right:30px}}
+@media(max-width:899px), (hover:none) and (pointer:coarse){
+  .directory{padding-bottom:28px}
+  .messenger-entry{grid-column:1/-1;margin-top:17px}
+  .messenger-launch.tile{width:100%;min-height:43px;border-radius:13px;padding:5px 11px;justify-content:flex-start;gap:9px;background:linear-gradient(115deg,#153950,#132238 88%);border-color:#4a9dd273;box-shadow:0 0 13px #1399db16}
+  .messenger-launch .category-icon{width:29px;height:29px;color:#73caff;background:#66c5ff12}
+  .messenger-launch .category-icon svg{width:22px;height:22px}
+  .messenger-launch strong{font-size:.8rem;color:#d8efff}
+  .messenger-launch .arrow{display:block;color:#83c9f3;font-size:.75rem}
+}
+.screen-shell.spotify-active{background:#1ed760}
+.screen-shell.game-active{background:#ffa0cb}
+.spotify-active .screen,.game-active .screen{border-bottom-left-radius:0;border-bottom-right-radius:0}
+.spotify-link{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;margin:0;padding:9px 14px;min-height:42px;border:0;border-radius:0 0 21px 21px;background:#1ed760;color:#081c11;font-weight:800;font-size:.83rem;transition:background .2s}
+.spotify-link svg{flex:none;width:24px;height:24px;color:#081c11}
+.spotify-link:hover,.spotify-link:focus-visible{background:#48ec82;color:#081c11}
+#game-open{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;margin:0;padding:9px 14px;min-height:42px;border:0;border-radius:0 0 21px 21px;background:#ffa0cb;color:#291321;font-weight:800;font-size:.83rem;transition:background .2s}
+#game-open svg{flex:none;width:24px;height:24px}
+#game-open:hover,#game-open:focus-visible{background:#ffb6d9;color:#291321}
+@media(max-width:600px){.spotify-link,#game-open{border-radius:0 0 14px 14px}}
+.messenger-page .atmosphere{background:radial-gradient(ellipse at 80% 12%,#1174b64f,transparent 52%),radial-gradient(ellipse at 15% 82%,#174e9d45,transparent 60%),#071321}
+.messenger-page #section-title{color:#e1f5ff;text-shadow:0 0 18px #239dff60;font-size:clamp(2.1rem,5.5vw,4.7rem)}
+.messenger-page #section-title svg{color:#58baff;filter:drop-shadow(0 0 7px #0cafff85)}
+#messenger-credit{width:fit-content;margin:2px 0 0 clamp(38px,5.9vw,80px);color:#a8cce7;font-size:clamp(.72rem,1.35vw,.95rem);font-weight:600;line-height:1.55;text-align:left}
+.messenger-page .back{background:#122b48;border-color:#2e81cd60;color:#a9d9ff}
+.messenger-page .screen-shell{background:linear-gradient(140deg,#64c9ff,#126ae1 55%,#1ea3e6);box-shadow:0 12px 36px #050e25a6,0 0 21px #118dff30}
+.messenger-page .screen{background:radial-gradient(ellipse at 55% 35%,#153c68,#091525 72%)}
+.messenger-page .queue{background:#101f32;border:1px solid #4b9de456;border-radius:22px}
+.messenger-page .queue-head{color:#d8efff;border-bottom-color:#439ce650}
+.messenger-page #playlist .episode{border:1px solid #3382c64a;background:#1a3856;color:#f0f8ff;border-radius:17px 17px 5px 17px;min-height:48px;padding:12px 14px}
+.messenger-page #playlist li:nth-child(even) .episode{border-radius:17px 17px 17px 5px;background:#142d49}
+.messenger-page #playlist .episode:hover,.messenger-page #playlist .episode[aria-pressed=true]{background:#127adb;border-color:#79cbff;color:#fff}
+.messenger-page .count,.messenger-page .duration{color:#82ceff}
+.messenger-page #playlist .episode[aria-pressed=true] .duration{color:#fff}
+.messenger-page #screen-message{color:#d4ecff;isolation:isolate}
 </style>
 <script defer src="./music/spectrum.js"></script>
-<script defer src="./main.js?v=20261126-7"></script>
+<script defer src="./main.js?v=20261128-6"></script>
 </head>
 <body class="intro" id="top">
 <header class="top"><div class="archive-banner" tabindex="-1" lang="ar" aria-label="أرشيف مجموعة موف من سنة 2017 إلى سنة 2024"><span class="ticker-track" aria-hidden="true"></span></div></header>
@@ -377,7 +437,7 @@ body.player-expanded .main{z-index:3}
 </div>
 <section id="collection-view" class="wrap collection" hidden>
 <a href="#collections" class="back"><span aria-hidden="true">←</span> All works</a>
-<div class="collection-head"><h1 id="section-title" tabindex="-1"></h1></div>
+<div class="collection-head"><h1 id="section-title" tabindex="-1"></h1><p id="messenger-credit" lang="ar" dir="rtl" hidden>هاد الصفحة برعاية هناء ميساكا</p></div>
 <div class="screen-layout">
 <div class="screen-shell"><div class="screen" id="player-screen"><div class="player-surface">
 <video controlslist="nodownload" id="player" playsinline webkit-playsinline preload="none" hidden></video>
@@ -397,7 +457,7 @@ body.player-expanded .main{z-index:3}
 <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m10 8 6 4-6 4z"/></svg>
 <span id="screen-label">No videos yet</span>
 </div>
-</div></div><button type="button" class="game-link" id="game-open" lang="ar" hidden>العب اللعبة</button></div>
+</div></div><button type="button" class="game-link" id="game-open" lang="ar" dir="rtl" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10c2.25 0 3.4 1.5 3.9 4l1 5.2c.5 2.55-2.12 3.8-3.8 2.05L15.5 15.7h-7l-2.6 2.55C4.2 20 1.6 18.75 2.1 16.2l1-5.2C3.6 8.5 4.75 7 7 7Z"/><path d="M6.6 10.2v4m-2-2h4"/><circle cx="16" cy="11.2" r=".75" fill="currentColor" stroke="none"/><circle cx="18.2" cy="13.4" r=".75" fill="currentColor" stroke="none"/></svg><span>العب اللعبة</span></button><a class="spotify-link" id="spotify-link" href="https://open.spotify.com/show/1dR2GO6lt63UMoqxyVMURN" target="_blank" rel="noopener noreferrer" lang="ar" dir="rtl" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11.5" fill="currentColor"/><path d="M6.2 9.2c4.55-1.35 8.65-.84 12.1 1.22M7 12.6c3.7-1.04 7.08-.59 10.03 1.12M7.8 15.7c2.96-.82 5.8-.41 8.16 1.04" fill="none" stroke="#1ed760" stroke-width="1.65" stroke-linecap="round"/></svg><span>استمع على سبوتيفاي</span></a></div>
 <aside class="queue" aria-labelledby="queue-title">
 <div class="queue-head"><h2 id="queue-title">Playlist</h2><span id="video-count" class="count"></span></div>
 <ol id="playlist"></ol>
