@@ -124,6 +124,36 @@ const collections = [
     {"title": "Mof Anime Awards", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556430/Mof_Anime_Awards_vbfwgx.mp4", "duration": "19:02"},
     {"title": "Dragon ball M.Review", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556475/Dbz-review_dikplq.mp4", "duration": "5:09"},
     {"title": "Lionel Ozil", "src": "https://res.cloudinary.com/dbo59baai/video/upload/v1795556252/Lionel_Ozil_ntnmqd.mp4", "duration": "0:40"}
+  ] },
+  { id: "messenger-suff", tone: "#60c6ff", wash: "#164b83", label: "MESSENGER SUFF", videos: [
+    {"title": "3ASSIR DUB 1", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/3ASSIR%20DUB%201.mp4"},
+    {"title": "3ASSIR DUB 2", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/3ASSIR%20DUB%202.mp4"},
+    {"title": "3ASSIR DUB 3", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/3ASSIR%20DUB%203.mp4"},
+    {"title": "3ASSIR DUB 4", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/3ASSIR%20DUB%204.mp4"},
+    {"title": "3ASSIR DUB 5", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/3ASSIR%20DUB%205.mp4"},
+    {"title": "3ASSIR DUB 6", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/3ASSIR%20DUB%206.mp4"},
+    {"title": "3ASSIR DUB 7", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/3ASSIR%20DUB%207.mp4"},
+    {"title": "3ASSIR DUB 8", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/3ASSIR%20DUB%208.mp4"},
+    {"title": "AVATAR HANAE", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/AVATAR%20HANAE.mp4"},
+    {"title": "AYMANE EL KATI", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/AYMANE%20EL%20KATI.mp4"},
+    {"title": "CUISINE 1", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/CUISINE%201.mp4"},
+    {"title": "CUISINE 2", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/CUISINE%202.mp4"},
+    {"title": "CUISINE 3", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/CEUISINE%203.mp4"},
+    {"title": "CUISINE 4", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/CUISINE%204.mp4"},
+    {"title": "CUISINE 5", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/CUISINE%205.mp4"},
+    {"title": "CUISINE 6", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/CUISINE%206.mp4"},
+    {"title": "CUISINE 7", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/Cuisine%207.mp4"},
+    {"title": "EZZOUBAIR VLOG", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/EZZOUBAIR%20VLOG.mp4"},
+    {"title": "FOOTBALL TA3LI9 1", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/FOOTBALL%20TA3LI9%201.mp4"},
+    {"title": "FOOTBALL TA3LI9 2", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/FOOTBALL%20TA3LI9%202.mp4"},
+    {"title": "OZIL NEWS", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/OZIL%20NEWS.mp4"},
+    {"title": "RAP ACHRAF", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/RAP%20ACHRAF.mp4"},
+    {"title": "RAP BHIRI", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/RAP%20BHIRI.mp4"},
+    {"title": "RAP ITZMAF", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/RAP%20ITZMAF.mp4"},
+    {"title": "RAP MERI EMU", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/RAP%20MERI%20EMU.mp4"},
+    {"title": "SHIT VIDEO", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/SHIT%20VIDEO.mp4"},
+    {"title": "SUVIVORS NEWS", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/SUVIVORS%20NEWS.mp4"},
+    {"title": "YOUSRA RAP", "src": "https://pub-c825b1a48c9c47ff9a747899f2e607c4.r2.dev/YOUSRA%20RAP.mp4"}
   ] }
 ];
 
@@ -219,7 +249,8 @@ const iconPaths = [
   'M7 3h10v18H7z M10 17h4',
   'M3 4h18v12H10l-5 4v-4H3z M7 8h10 M7 12h7',
   'M9 6a3 3 0 0 1 6 0v6a3 3 0 0 1-6 0z M6 11v1a6 6 0 0 0 12 0v-1 M12 18v3 M9 21h6',
-  'M3 6h4l10 12h4 M17 14l4 4-4 4 M3 18h4l10-12h4 M17 2l4 4-4 4'
+  'M3 6h4l10 12h4 M17 14l4 4-4 4 M3 18h4l10-12h4 M17 2l4 4-4 4',
+  'M12 2.2C6.35 2.2 2 6.24 2 11.45c0 2.79 1.31 5.23 3.5 6.95L5.5 22l3.55-2.04c.95.26 1.94.41 2.95.41 5.65 0 10-3.92 10-8.92S17.65 2.2 12 2.2Z M5.8 14.65l4.9-5.15 3.1 2.6 4.4-2.55-4.88 5.25-3.12-2.6Z'
 ];
 const svgNS = "http://www.w3.org/2000/svg";
 
@@ -228,6 +259,11 @@ const tiles = collections.map((collection, index) => {
   const link = document.createElement("a");
   link.href = "#" + collection.id;
   link.className = "tile";
+  if (collection.id === "messenger-suff") {
+    item.className = "messenger-entry";
+    link.classList.add("messenger-launch");
+    link.setAttribute("aria-label", collection.label);
+  }
   link.style.setProperty("--order", index);
   link.style.setProperty("--tone", collection.tone);
   const iconBox = document.createElement("span");
@@ -244,6 +280,11 @@ const tiles = collections.map((collection, index) => {
   path.setAttribute("stroke-width", "1.5");
   path.setAttribute("stroke-linejoin", "round");
   path.setAttribute("stroke-linecap", "round");
+  if (collection.id === "messenger-suff") {
+    path.setAttribute("fill", "currentColor");
+    path.setAttribute("fill-rule", "evenodd");
+    path.setAttribute("stroke", "none");
+  }
   icon.append(path);
   iconBox.append(icon);
   const label = document.createElement("strong");
@@ -500,11 +541,32 @@ muteButton.addEventListener("click", () => {
     player.muted = !player.muted;
   }
 });
+let requestedFullscreenOrientation = "";
+function syncFullscreenOrientation() {
+  const active = playerScreen.classList.contains("is-expanded") && mobileView.matches;
+  const known = player.videoWidth > 0 && player.videoHeight > 0;
+  const mode = active && known ? (player.videoHeight > player.videoWidth ? "portrait" : "landscape") : "";
+  playerScreen.toggleAttribute("data-landscape", mode === "landscape");
+  playerScreen.toggleAttribute("data-portrait", mode === "portrait");
+  if (!active) {
+    if (requestedFullscreenOrientation) {
+      try { screen.orientation?.unlock?.(); } catch {}
+    }
+    requestedFullscreenOrientation = "";
+    return;
+  }
+  if (!mode || document.fullscreenElement !== playerScreen || mode === requestedFullscreenOrientation) return;
+  requestedFullscreenOrientation = mode;
+  // Native orientation locking is optional; CSS supplies the matching layout otherwise.
+  try { Promise.resolve(screen.orientation?.lock?.(mode)).catch(() => {}); } catch {}
+}
+player.addEventListener("loadedmetadata", syncFullscreenOrientation);
+player.addEventListener("resize", syncFullscreenOrientation);
 function updateFullscreen(fallback = false) {
   const active = fallback || document.fullscreenElement === playerScreen;
   playerScreen.classList.toggle("is-expanded", active);
   playerScreen.toggleAttribute("data-fullscreen-fallback", fallback);
-  playerScreen.toggleAttribute("data-landscape", active && mobileView.matches);
+  syncFullscreenOrientation();
   document.body.classList.toggle("player-expanded", active);
   fullscreenButton.toggleAttribute("data-active", active);
   const label = active ? "Exit fullscreen" : "Fullscreen";
@@ -564,15 +626,10 @@ fullscreenButton.addEventListener("click", async () => {
     return;
   }
   guardFullscreenBack();
-  if (mobileView.matches && document.fullscreenElement === playerScreen) {
-    // A rotated surface also covers browsers that reject orientation locking.
-    try { await screen.orientation?.lock?.("landscape"); } catch {}
-  }
+  syncFullscreenOrientation();
 });
 document.addEventListener("fullscreenchange", () => {
-  const wasLandscape = playerScreen.hasAttribute("data-landscape");
   updateFullscreen(playerScreen.hasAttribute("data-fullscreen-fallback"));
-  if (wasLandscape && document.fullscreenElement !== playerScreen) screen.orientation?.unlock?.();
 });
 document.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && playerScreen.hasAttribute("data-fullscreen-fallback")) exitPlayerFullscreen().catch(() => {});
@@ -1762,6 +1819,8 @@ function clearPlayer() {
   selectedDuration = 0;
   if (playerScreen.classList.contains("is-expanded")) exitPlayerFullscreen().catch(() => {});
   byId("game-open").hidden = true;
+  byId("spotify-link").hidden = true;
+  playerScreen.closest(".screen-shell").classList.remove("spotify-active", "game-active");
   closeGame();
   player.hidden = true;
   playerTools.hidden = true;
@@ -1817,6 +1876,11 @@ function renderPlaylist(videos, collectionId) {
       emptyPanorama();showTools();
       const gameButton = byId("game-open");
       gameButton.hidden = video.title !== "DUB 2022 - TEAM 2";
+      playerScreen.closest(".screen-shell").classList.toggle("game-active", !gameButton.hidden);
+      const spotifyLink = byId("spotify-link");
+      spotifyLink.hidden = video.title !== "كفاح روح";
+      playerScreen.closest(".screen-shell").classList.toggle("spotify-active", !spotifyLink.hidden);
+      spotifyLink.target = mobileView.matches ? "_self" : "_blank";
       player.setAttribute("aria-label", label.textContent);
       selectedDuration = video.duration
         ? video.duration.split(":").reduce((seconds, unit) => seconds * 60 + Number(unit), 0)
@@ -1875,6 +1939,8 @@ function renderRoute(moveFocus) {
   clearPlayer();
   document.body.classList.toggle("has-work", Boolean(collection));
   document.body.classList.toggle("deep-web", collection === secretCollection);
+  document.body.classList.toggle("messenger-page", collection?.id === "messenger-suff");
+  byId("messenger-credit").hidden = collection?.id !== "messenger-suff";
   document.body.style.setProperty("--studio-tone", collection?.tone || "#ff9d60");
   document.body.style.setProperty("--studio-wash", collection?.wash || "#78442d");
   home.hidden = Boolean(collection);
@@ -1891,7 +1957,7 @@ function renderRoute(moveFocus) {
     const titleIcon = collection === secretCollection ? document.createElementNS(svgNS,"svg") : tiles[index].querySelector("svg").cloneNode(true);
     if (collection === secretCollection) {
       titleIcon.setAttribute("viewBox","0 0 24 24");
-      titleIcon.innerHTML = '<path d="M6 10V7a6 6 0 0 1 12 0v3M3 11h18v9H3zM9 15h6m-3-3v6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>';
+      titleIcon.innerHTML = '<path d="M7.5 10V7a4.5 4.5 0 0 1 9 0v3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><rect x="4.5" y="10" width="15" height="11.7" rx="3.3" fill="currentColor" fill-opacity=".13" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="14.9" r="1.45" fill="currentColor"/><path d="M12 16v2.1" stroke="currentColor" stroke-width="1.45" stroke-linecap="round"/>';
     }
     titleIcon.setAttribute("aria-hidden", "true");
     replaceContents(sectionTitle, titleIcon, titleText);
@@ -1903,7 +1969,7 @@ function renderRoute(moveFocus) {
         if(parent.tagName==="DETAILS")parent.open=true;
       }
       button?.click();
-    } else if (collection !== secretCollection) drawPanorama(collection);
+    } else if (collection !== secretCollection && collection.id !== "messenger-suff") drawPanorama(collection);
     if (typeof collectionView.getAnimations === "function") collectionView.getAnimations().forEach((animation) => animation.cancel());
     if (!mobileView.matches && collection !== secretCollection && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
       animateIfSupported(collectionView, [{ opacity: 0, transform: "translateY(10px)" }, { opacity: 1, transform: "translateY(0)" }], { duration: 360, easing: "ease-out" });
