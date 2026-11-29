@@ -393,16 +393,16 @@ body.player-expanded .main{z-index:3}
   .messenger-launch strong{font-size:.8rem;color:#d8efff}
   .messenger-launch .arrow{display:block;color:#83c9f3;font-size:.75rem}
 }
-.screen-shell.spotify-active{background:#1ed760}
+.screen-shell.spotify-active{background:#37895b}
 .screen-shell.game-active{background:#ffa0cb}
-.screen-shell.youtube-active{background:#e00020}
+.screen-shell.youtube-active{background:#a7424c}
 .spotify-active .screen,.game-active .screen,.youtube-active .screen{border-bottom-left-radius:0;border-bottom-right-radius:0}
-.spotify-link,.youtube-link{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;margin:0;padding:9px 14px;min-height:42px;border:0;border-radius:0 0 21px 21px;background:#1ed760;color:#081c11;font-weight:800;font-size:.83rem;transition:background .2s}
-.spotify-link svg,.youtube-link svg{flex:none;width:24px;height:24px;color:#081c11}
-.spotify-link:hover,.spotify-link:focus-visible{background:#48ec82;color:#081c11}
-.youtube-link{background:#e00020;color:#fff}
-.youtube-link svg{color:#fff}
-.youtube-link:hover,.youtube-link:focus-visible{background:#c5001d;color:#fff}
+.spotify-link,.youtube-link{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;margin:0;padding:9px 14px;min-height:42px;border:0;border-radius:0 0 21px 21px;background:#20623d;color:#d8f5df;font-weight:800;font-size:.83rem;transition:background .2s}
+.spotify-link svg,.youtube-link svg{flex:none;width:24px;height:24px;color:#a2efb8}
+.spotify-link:hover,.spotify-link:focus-visible{background:#28774b;color:#ecfff0}
+.youtube-link{background:#842e39;color:#ffdde0}
+.youtube-link svg{color:#ffc1c8}
+.youtube-link:hover,.youtube-link:focus-visible{background:#a03b47;color:#fff}
 #game-open{display:flex;align-items:center;justify-content:center;gap:9px;width:100%;margin:0;padding:9px 14px;min-height:42px;border:0;border-radius:0 0 21px 21px;background:#ffa0cb;color:#291321;font-weight:800;font-size:.83rem;transition:background .2s}
 #game-open svg{flex:none;width:24px;height:24px}
 #game-open:hover,#game-open:focus-visible{background:#ffb6d9;color:#291321}
@@ -444,8 +444,8 @@ body.player-expanded .main{z-index:3}
   .intro .reel-frame{min-height:150px}
 }
 </style>
-<script defer src="./music/spectrum.js"></script>
-<script defer src="./main.js?v=20261128-13"></script>
+<script defer src="./music/spectrum.js?v=20261129-1"></script>
+<script defer src="./main.js?v=20261129-2"></script>
 </head>
 <body class="intro" id="top">
 <header class="top"><div class="archive-banner" tabindex="-1" lang="ar" aria-label="أرشيف مجموعة موف من سنة 2017 إلى سنة 2024"><span class="ticker-track" aria-hidden="true"></span></div></header>
@@ -491,7 +491,7 @@ body.player-expanded .main{z-index:3}
 <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m10 8 6 4-6 4z"/></svg>
 <span id="screen-label">No videos yet</span>
 </div>
-</div></div><button type="button" class="game-link" id="game-open" lang="ar" dir="rtl" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10c2.25 0 3.4 1.5 3.9 4l1 5.2c.5 2.55-2.12 3.8-3.8 2.05L15.5 15.7h-7l-2.6 2.55C4.2 20 1.6 18.75 2.1 16.2l1-5.2C3.6 8.5 4.75 7 7 7Z"/><path d="M6.6 10.2v4m-2-2h4"/><circle cx="16" cy="11.2" r=".75" fill="currentColor" stroke="none"/><circle cx="18.2" cy="13.4" r=".75" fill="currentColor" stroke="none"/></svg><span>العب اللعبة</span></button><a class="spotify-link" id="spotify-link" href="https://open.spotify.com/show/1dR2GO6lt63UMoqxyVMURN" target="_blank" rel="noopener noreferrer" lang="ar" dir="rtl" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11.5" fill="currentColor"/><path d="M6.2 9.2c4.55-1.35 8.65-.84 12.1 1.22M7 12.6c3.7-1.04 7.08-.59 10.03 1.12M7.8 15.7c2.96-.82 5.8-.41 8.16 1.04" fill="none" stroke="#1ed760" stroke-width="1.65" stroke-linecap="round"/></svg><span>استمع على سبوتيفاي</span></a><a class="youtube-link" id="youtube-link" href="https://youtu.be/60b0EFdjGd4" target="_blank" rel="noopener noreferrer" lang="ar" dir="rtl" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 8.2a3 3 0 0 0-2.1-2.1C19 5.6 12 5.6 12 5.6s-7 0-8.9.5A3 3 0 0 0 1 8.2 30 30 0 0 0 .5 12a30 30 0 0 0 .5 3.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 30 30 0 0 0 .5-3.8 30 30 0 0 0-.5-3.8Z"/><path fill="#e00020" d="m9.6 8.6 6.2 3.4-6.2 3.4Z"/></svg><span>مشاهدة نسخة اليوتيوب</span></a></div>
+</div></div><button type="button" class="game-link" id="game-open" lang="ar" dir="rtl" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10c2.25 0 3.4 1.5 3.9 4l1 5.2c.5 2.55-2.12 3.8-3.8 2.05L15.5 15.7h-7l-2.6 2.55C4.2 20 1.6 18.75 2.1 16.2l1-5.2C3.6 8.5 4.75 7 7 7Z"/><path d="M6.6 10.2v4m-2-2h4"/><circle cx="16" cy="11.2" r=".75" fill="currentColor" stroke="none"/><circle cx="18.2" cy="13.4" r=".75" fill="currentColor" stroke="none"/></svg><span>العب اللعبة</span></button><a class="spotify-link" id="spotify-link" href="https://open.spotify.com/show/1dR2GO6lt63UMoqxyVMURN" target="_blank" rel="noopener noreferrer" lang="ar" dir="rtl" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11.5" fill="currentColor"/><path d="M6.2 9.2c4.55-1.35 8.65-.84 12.1 1.22M7 12.6c3.7-1.04 7.08-.59 10.03 1.12M7.8 15.7c2.96-.82 5.8-.41 8.16 1.04" fill="none" stroke="#20623d" stroke-width="1.65" stroke-linecap="round"/></svg><span>استمع على سبوتيفاي</span></a><a class="youtube-link" id="youtube-link" href="https://youtu.be/60b0EFdjGd4" target="_blank" rel="noopener noreferrer" lang="ar" dir="rtl" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M23 8.2a3 3 0 0 0-2.1-2.1C19 5.6 12 5.6 12 5.6s-7 0-8.9.5A3 3 0 0 0 1 8.2 30 30 0 0 0 .5 12a30 30 0 0 0 .5 3.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 30 30 0 0 0 .5-3.8 30 30 0 0 0-.5-3.8Z"/><path fill="#842e39" d="m9.6 8.6 6.2 3.4-6.2 3.4Z"/></svg><span>مشاهدة نسخة اليوتيوب</span></a></div>
 <aside class="queue" aria-labelledby="queue-title">
 <div class="queue-head"><h2 id="queue-title">Playlist</h2><span id="video-count" class="count"></span></div>
 <ol id="playlist"></ol>
