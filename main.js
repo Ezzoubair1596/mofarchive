@@ -98,6 +98,9 @@ const collections = [
     {"title": "Wissada chan Review 1", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Wissada_chan_Review_di93l4.mp4", "duration": "2:51"},
     {"title": "Wissada chan Review 2", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Wissada_Chan_-_REVIEW_bvi4s0.mp4", "duration": "6:28"},
     {"title": "MOF Anniversary 2019", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/MOF_anniversary_2019_igonb8.mp4", "duration": "4:01"},
+    {"title": "Yahya Legend Song", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Yahya%20Song.mp4", "duration": "2:45", "still": "randoms-yahya.jpg"},
+    {"title": "Daddy Son Ozil", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Daddy%20Son%20Ozil.mp4", "duration": "0:12", "still": "randoms-daddy.jpg"},
+    {"title": "Hanae Makeup Tutorial", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/Hanae%20Makeup%20Tutorial.mp4", "duration": "5:05", "still": "randoms-hanae.jpg"},
     {"title": "STORY TIME", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/STORY_TIME_z8yvp7.mp4", "duration": "4:36"},
     {"title": "MOF BUZZ 01", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/mof_buz_1_rktazf.mp4", "duration": "2:15"},
     {"title": "MOF BUZZ 02", "src": "https://pub-44ff7600153049fd909226ce2b52913c.r2.dev/mof_buzz_2_du787s.mp4", "duration": "1:15"},
@@ -639,7 +642,7 @@ let requestedFullscreenOrientation = "";
 function syncFullscreenOrientation() {
   const active = playerScreen.classList.contains("is-expanded") && mobileView.matches;
   const known = player.videoWidth > 0 && player.videoHeight > 0;
-  const mode = active && known ? (player.videoHeight > player.videoWidth ? "portrait" : "landscape") : "";
+  const mode = active ? (player.dataset.forcePortrait === "true" ? "portrait" : known ? (player.videoHeight > player.videoWidth ? "portrait" : "landscape") : "") : "";
   playerScreen.toggleAttribute("data-landscape", mode === "landscape");
   playerScreen.toggleAttribute("data-portrait", mode === "portrait");
   if (!active) {
@@ -1684,9 +1687,29 @@ const archiveSongs = [
   {title: "فارسات الليل – كوثر وهناء", file: "night-riders"},
   {title: "إيروكا – لن أعود للوراء", file: "eureka"},
   {title: "هكذا هي الحياة – نهيلة", file: "life"},
-  {title: "أبطال الديجيتال - يحيى، أيمن، وئام و نهيلة", file: "digimon-mof"}
+  {title: "أبطال الديجيتال - يحيى، أيمن، وئام و نهيلة", file: "digimon-mof"},
+  {title: "يحيى بنشليخة الأسطورة", file: "yahya-song"},
+  {title: "بليزين تينز - سبيستون", file: "blazing-teens"}
 ];
 const archiveAudio = byId("archive-audio");
+function setArchiveMediaMetadata(title) {
+  if (!("mediaSession" in navigator) || typeof window.MediaMetadata !== "function") return;
+  try {
+    navigator.mediaSession.metadata = new MediaMetadata({
+      title: title || "MOF Archive",
+      artist: "MOF Archive",
+      artwork: [{src: new URL("./music/notification-art.jpg", document.baseURI).href, sizes:"512x512", type:"image/jpeg"}]
+    });
+  } catch (_) {}
+}
+for (const eventName of ["play", "playing"]) {
+  archiveAudio.addEventListener(eventName, () => {
+    if (currentSong && !videoIsPlaying() && !archiveAudio.paused) setArchiveMediaMetadata(currentSong.title);
+  });
+  player.addEventListener(eventName, () => {
+    if (!player.paused && !player.hidden) setArchiveMediaMetadata(player.getAttribute("aria-label"));
+  });
+}
 const musicToggle = byId("music-toggle");
 const musicTitle = byId("music-title");
 const musicTitleInner = musicTitle.querySelector(".music-title-inner");
@@ -1964,6 +1987,7 @@ function clearPlayer() {
   byId("youtube-link").hidden = true;
   playerScreen.closest(".screen-shell").classList.remove("spotify-active", "game-active", "youtube-active");
   closeGame();
+  delete player.dataset.forcePortrait;
   player.hidden = true;
   playerTools.hidden = true;
   player.preload = "none";
@@ -2046,6 +2070,7 @@ function renderPlaylist(videos, collectionId) {
       pendingStartNote = video.startNote || "";
       // Metadata is requested only for the selected video (never the playlist).
       player.preload = "metadata";
+      player.dataset.forcePortrait = video.title === "CUISINE 5" ? "true" : "false";
       player.dataset.originalSrc = video.src;
       player.src = mobileVideoSource(video.src);
       syncPlayer();
@@ -2290,6 +2315,18 @@ const reelClips = shuffledReelIds().map(id => ({
   src: "./clips/"+id+".mp4", poster: "./clips/"+id+".jpg"
 }));
 const visibleReelPreviews = new Set();
+let blockedReelPreviews = new WeakSet();
+const pendingReelPreviews = new WeakSet();
+let reelGeometryTimer = null;
+function stopReelGeometryTimer() {
+  clearInterval(reelGeometryTimer);
+  reelGeometryTimer = null;
+}
+function startReelGeometryTimer() {
+  stopReelGeometryTimer();
+  if ((mobileView.matches && document.body.classList.contains("intro")) || !reelObserver)
+    reelGeometryTimer = setInterval(syncPreviews, 650);
+}
 const reelObserver = typeof IntersectionObserver === "function" ? new IntersectionObserver((entries) => {
   for (const entry of entries) {
     const preview = entry.target.querySelector("video");
@@ -2301,21 +2338,54 @@ const reelObserver = typeof IntersectionObserver === "function" ? new Intersecti
 
 function syncPreviews() {
   const shouldPlay = !document.hidden && !home.hidden && !reelReducedMotion.matches;
+  const useGeometry = !reelObserver || (mobileView.matches && document.body.classList.contains("intro"));
+  const rootBounds = shouldPlay && useGeometry ? reelTrack.closest(".hero-reel").getBoundingClientRect() : null;
   for (const preview of reelTrack.querySelectorAll("video")) {
-    if (shouldPlay && visibleReelPreviews.has(preview)) playMedia(preview, () => {});
-    else preview.pause();
+    let visible = visibleReelPreviews.has(preview);
+    if (rootBounds) {
+      const bounds = preview.parentElement.getBoundingClientRect();
+      visible = bounds.width > 0 && bounds.height > 0 &&
+        bounds.bottom > rootBounds.top && bounds.top < rootBounds.bottom &&
+        bounds.right > rootBounds.left && bounds.left < rootBounds.right;
+    }
+    if (shouldPlay && visible) {
+      preview.muted = true;
+      if (!preview.paused || pendingReelPreviews.has(preview) || blockedReelPreviews.has(preview)) continue;
+      try {
+        pendingReelPreviews.add(preview);
+        const attempt = preview.play();
+        if (attempt && typeof attempt.then === "function") attempt.then(
+          () => pendingReelPreviews.delete(preview),
+          error => { pendingReelPreviews.delete(preview); if (error?.name !== "AbortError") blockedReelPreviews.add(preview); }
+        );
+        else pendingReelPreviews.delete(preview);
+      } catch (_) {
+        pendingReelPreviews.delete(preview);
+        blockedReelPreviews.add(preview);
+      }
+    } else {
+      if (!preview.paused || pendingReelPreviews.has(preview)) preview.pause();
+    }
   }
 }
+function retryReelAfterGesture() {
+  if (!document.body.classList.contains("intro")) return;
+  blockedReelPreviews = new WeakSet();
+  syncPreviews();
+}
+document.addEventListener("pointerdown", retryReelAfterGesture, {passive:true});
+document.addEventListener("touchstart", retryReelAfterGesture, {passive:true});
 
 function setupReel() {
   if (!reelMode.matches && !document.body.classList.contains("intro")) {
     for (const preview of reelTrack.querySelectorAll("video")) preview.pause();
     if (reelObserver) reelObserver.disconnect();
     visibleReelPreviews.clear();
+    stopReelGeometryTimer();
     replaceContents(reelTrack);
     return;
   }
-  if (reelTrack.firstChild) return;
+  if (reelTrack.firstChild) { startReelGeometryTimer(); syncPreviews(); return; }
 
   const group = document.createElement("div");
   group.className = "reel-group";
@@ -2325,8 +2395,11 @@ function setupReel() {
     const preview = document.createElement("video");
     preview.muted = true;
     preview.defaultMuted = true;
+    preview.setAttribute("muted", "");
     preview.loop = true;
     preview.playsInline = true;
+    preview.setAttribute("playsinline", "");
+    preview.setAttribute("webkit-playsinline", "");
     preview.preload = "none";
     preview.poster = clip.poster;
 
@@ -2339,11 +2412,16 @@ function setupReel() {
     frame.querySelector("video").muted = true;
     if (reelObserver) reelObserver.observe(frame);
   }
+  startReelGeometryTimer();
   syncPreviews();
 }
 observeMediaQuery(reelMode, setupReel);
 observeMediaQuery(reelReducedMotion, syncPreviews);
-document.addEventListener("visibilitychange", syncPreviews);
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) stopReelGeometryTimer();
+  else { blockedReelPreviews = new WeakSet(); if(reelTrack.firstChild) startReelGeometryTimer(); }
+  syncPreviews();
+});
 let idleTimer;
 function showTools() {
   clearTimeout(idleTimer);
@@ -2389,7 +2467,8 @@ function drawPanorama(collection) {
     image.onerror = () => {
       if (generation === slideGeneration && ++failures < collection.videos.length) slideTimer = setTimeout(advance, 150);
     };
-    image.src = "./stills/"+collection.id+"-"+(next+1)+".jpg";
+    const stillIndex = collection.id === "randoms" && next >= 6 ? next - 2 : next + 1;
+    image.src = "./stills/" + (collection.videos[next].still || (collection.id + "-" + stillIndex + ".jpg"));
     next = (next + 1) % collection.videos.length;
   }
   if (collection.videos.length) advance();
