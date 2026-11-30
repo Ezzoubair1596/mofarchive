@@ -443,9 +443,11 @@ body.player-expanded .main{z-index:3}
   .screen:not(.is-expanded){height:0;padding-top:56.25%}
   .intro .reel-frame{min-height:150px}
 }
+/* Programmatic focus targets are not interactive controls. */
+#section-title:focus,#player-screen:focus{outline:none}
 </style>
 <script defer src="./music/spectrum.js?v=20261129-1"></script>
-<script defer src="./main.js?v=20261129-2"></script>
+<script defer src="./main.js?v=20261130-1"></script>
 </head>
 <body class="intro" id="top">
 <header class="top"><div class="archive-banner" tabindex="-1" lang="ar" aria-label="أرشيف مجموعة موف من سنة 2017 إلى سنة 2024"><span class="ticker-track" aria-hidden="true"></span></div></header>
@@ -471,7 +473,7 @@ body.player-expanded .main{z-index:3}
 <a href="#collections" class="back"><span aria-hidden="true">←</span> All works</a>
 <div class="collection-head"><h1 id="section-title" tabindex="-1"></h1><p id="messenger-credit" lang="ar" dir="rtl" hidden>هاد الصفحة برعاية هناء ميساكا</p></div>
 <div class="screen-layout">
-<div class="screen-shell"><div class="screen" id="player-screen"><div class="player-surface">
+<div class="screen-shell"><div class="screen" id="player-screen" tabindex="-1"><div class="player-surface">
 <video controlslist="nodownload" id="player" playsinline webkit-playsinline preload="none" hidden></video>
 <button type="button" id="player-replay" class="player-replay" aria-label="Replay video" title="Replay video" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11a8 8 0 1 1 1.9 5.2"/><path d="M4 5v6h6"/></svg></button>
 <button type="button" id="player-intro-jump" class="player-intro-jump" dir="rtl" lang="ar" hidden><span id="player-intro-jump-label">إنطلاق اللايف</span> <span aria-hidden="true">»</span></button>
