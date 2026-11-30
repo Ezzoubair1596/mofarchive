@@ -587,17 +587,30 @@ if (typeof window.PointerEvent === "function") {
     }
   }, { passive: true });
 }
+function focusPlaybackSurface() {
+  if (mobileView.matches || player.hidden || !player.hasAttribute("src")) return;
+  // A neutral, non-tab-stop target avoids leaving the keyboard ring on a heading,
+  // playlist entry or slider. Normal Tab navigation remains available.
+  try { playerScreen.focus({preventScroll:true}); }
+  catch (_) { playerScreen.focus(); }
+}
 document.addEventListener("keydown", (event) => {
   if (mobileView.matches || player.hidden || !player.hasAttribute("src")) return;
-  if (event.altKey || event.ctrlKey || event.metaKey) return;
-  if (event.target instanceof Element && event.target.closest("input, textarea, select, [contenteditable]")) return;
+  if (event.altKey || event.ctrlKey || event.metaKey || gameDialog.hasAttribute("open")) return;
   if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") return;
+  const editable = event.target instanceof Element
+    ? event.target.closest("input, textarea, select, [contenteditable]") : null;
+  // The seek slider must use the same five-second arrows as the video.
+  // Volume and other input controls keep their normal keyboard behaviour.
+  if (editable && editable !== seek) return;
   event.preventDefault();
+  scrubbing = false;
+  focusPlaybackSurface();
   const step = event.key === "ArrowRight" ? 5 : -5;
   skipAhead(step);
   showSkipHint(step, 5, step > 0 ? "right" : "left");
   showTools();
-});
+}, true);
 seek.addEventListener("input", () => {
   scrubbing = true;
   const duration = playbackDuration();
@@ -623,7 +636,10 @@ function commitSeek(value = Number(seek.value)) {
 seek.addEventListener("change", () => commitSeek());
 seek.addEventListener("pointerup", () => {
   const value = Number(seek.value);
-  setTimeout(() => commitSeek(value), 0);
+  setTimeout(() => {
+    commitSeek(value);
+    focusPlaybackSurface();
+  }, 0);
 });
 volume.addEventListener("input", () => {
   player.volume = Number(volume.value);
@@ -660,6 +676,7 @@ function syncFullscreenOrientation() {
 player.addEventListener("loadedmetadata", syncFullscreenOrientation);
 player.addEventListener("resize", syncFullscreenOrientation);
 function updateFullscreen(fallback = false) {
+  const wasExpanded = playerScreen.classList.contains("is-expanded");
   const active = fallback || document.fullscreenElement === playerScreen;
   playerScreen.classList.toggle("is-expanded", active);
   playerScreen.toggleAttribute("data-fullscreen-fallback", fallback);
@@ -669,7 +686,16 @@ function updateFullscreen(fallback = false) {
   const label = active ? "Exit fullscreen" : "Fullscreen";
   fullscreenButton.title = label;
   fullscreenButton.setAttribute("aria-label", label);
-  if (active) showTools();
+  if (active) {
+    showTools();
+    focusPlaybackSurface();
+  } else if (wasExpanded) {
+    // Browsers may restore the previously focused slider after fullscreen exits.
+    focusPlaybackSurface();
+    requestAnimationFrame(() => {
+      if (!playerScreen.classList.contains("is-expanded")) focusPlaybackSurface();
+    });
+  }
 }
 
 let fullscreenHistoryGuard = false;
@@ -2073,6 +2099,7 @@ function renderPlaylist(videos, collectionId) {
       player.dataset.forcePortrait = video.title === "CUISINE 5" ? "true" : "false";
       player.dataset.originalSrc = video.src;
       player.src = mobileVideoSource(video.src);
+      focusPlaybackSurface();
       syncPlayer();
       playMedia(player, () => {
         // If autoplay is restricted, the play button stays available.
@@ -2167,7 +2194,8 @@ function renderRoute(moveFocus) {
       animateIfSupported(collectionView, [{ opacity: 0, transform: "translateY(10px)" }, { opacity: 1, transform: "translateY(0)" }], { duration: 360, easing: "ease-out" });
     }
     window.scrollTo(0, 0);
-    if (moveFocus) sectionTitle.focus({ preventScroll: true });
+    if (moveFocus && !player.hidden) focusPlaybackSurface();
+    else if (moveFocus) sectionTitle.focus({ preventScroll: true });
     return;
   }
 
